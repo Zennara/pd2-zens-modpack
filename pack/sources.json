@@ -182,24 +182,10 @@
    "sha256": "1de264bdfa47b388aff1b1cc98451444c58dc9999503ca9dcc6b554c557ca11f"
   },
   "tried": [],
-  "bad": 13,
+  "bad": 0,
   "diff": {
    "inside": "HD Contraband",
-   "changed": [
-    "main.xml",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/barrel_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/charge_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/fg_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/flash_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/gas_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/grip_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/lower_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/m203_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/mag_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/sights_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/stock_df.texture",
-    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/upper_df.texture"
-   ],
+   "changed": [],
    "missing": [],
    "extra": [],
    "same_names": 70
@@ -1080,17 +1066,10 @@
    "sha256": "f8320fe1e5811d529e6c3e7312d4e5371f340ac809e8856d2d038fe1b6ece766"
   },
   "tried": [],
-  "bad": 6,
+  "bad": 0,
   "diff": {
    "inside": "Hawk",
-   "changed": [
-    "main.xml",
-    "readme.txt",
-    "soundbanks/weapon_com5.bnk",
-    "soundbanks/weapon_g36.bnk",
-    "soundbanks/weapon_minigun.bnk",
-    "version.txt"
-   ],
+   "changed": [],
    "missing": [],
    "extra": [],
    "same_names": 232
