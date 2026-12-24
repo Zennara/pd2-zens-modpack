@@ -72,7 +72,8 @@ def bundle(name, files, out):
 
 
 def asset_name(name):
-    return "".join(c if c.isalnum() or c in "-_." else "." for c in name).strip(".")
+    # GitHub renames files with other characters or several dots in a row, which would break their links.
+    return re.sub(r"\.{2,}", ".", re.sub(r"[^A-Za-z0-9_.-]", ".", name)).strip(".")
 
 
 def asset(name, data, out):
