@@ -1,0 +1,12 @@
+{
+    "name": "Zen's Modpack",
+    "description": "Keeps Zen's Modpack up to date and shows when a new version is out.",
+    "author": "Zen",
+    "version": "1.0.0",
+    "blt_version": 2,
+    "priority": 9999,
+    "hooks": [
+        {"hook_id": "lib/managers/menumanager", "script_path": "lua/Pack.lua"},
+        {"hook_id": "lib/managers/menumanagerpd2", "script_path": "lua/Pack.lua"}
+    ]
+}
