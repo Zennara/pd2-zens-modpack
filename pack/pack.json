@@ -1,0 +1,131 @@
+{
+ "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
+ "game_build": "27529599",
+ "not_in_pack": [
+  "Zen's Mod Updater",
+  "Zen's Modpack"
+ ],
+ "bundled": [
+  "Drop-in Desync Fix",
+  "DragonsBreath",
+  "FirstPersonBody",
+  "Hawk Fix",
+  "Lobby & Join Fixes",
+  "Network Crash Guards",
+  "PD3 Interaction Animations",
+  "Tactical Callout Engine",
+  "Unlimited Enemy Render Distance",
+  "Void UI Hotline",
+  "Zen XAudio Setup",
+  "Zen's Crew Loadout Previews",
+  "Zen's Faithful Mask Preview",
+  "Zen's Hotline Scoreboard",
+  "Zen's Intimidated Outlines"
+ ],
+ "never_bundle": [
+  "Auto Fire Sound Fix",
+  "Better Melee Animation",
+  "DOOM Inspired MASK Equip",
+  "Hawk",
+  "Re-Texture Project",
+  "Reset Inventory Profiles",
+  "Restoration Mod Blood Effects",
+  "Visual Fixes & Tweaks"
+ ],
+ "take_newest": [
+  "Hawk",
+  "HD Contraband"
+ ],
+ "hd": [
+  "HD Arbiter",
+  "HD Contraband",
+  "HD Six Seven",
+  "HD Some Masks",
+  "HD Throwables",
+  "PAYDAY 2 Tactical Vests - Enhanced Textures",
+  "PAYDAY 2 The Payday Crew - Enhanced Textures",
+  "Re-Texture Project"
+ ],
+ "runtime_files": {
+  "Hawks's Faithful Weapon Preview Reworked": [
+   "cache",
+   "native/native.log",
+   "settings.json"
+  ],
+  "Zen's Faithful Mask Preview": [
+   "cache",
+   "native/native.log"
+  ],
+  "Profile Character Saver": [
+   "version.txt"
+  ]
+ },
+ "loose": [
+  {
+   "folder": "SuperBLT loader",
+   "group": "core",
+   "url": "https://storage.modworkshop.net/mods/files/58342_103785_qCe49qkQi20sXLQ3r9XZn6qd75kvwdGwsgszXmZg.zip?filename=SuperBLT-4.0.6-beta.zip",
+   "files": {
+    "WSOCK32.dll": "WSOCK32.dll"
+   },
+   "sha256": "59fe3e4477e8073d749506a5a329e2ee20644fd898211c9d472e1d30c9bf4b5d",
+   "size": 8075424
+  },
+  {
+   "folder": "ReShade",
+   "group": "reshade",
+   "url": "https://reshade.me/downloads/ReShade_Setup_6.9.1.exe",
+   "sha256": "383354d97bab8378bcc132e2e214010f7220f45021903108754bc4dac01b8eca",
+   "size": 4171000,
+   "files": {
+    "ReShade64.dll": "dxgi.dll"
+   }
+  },
+  {
+   "folder": "ReShade shaders",
+   "group": "reshade",
+   "bundle": [
+    "reshade-shaders"
+   ]
+  }
+ ],
+ "conflicts": [
+  "VoidUI",
+  "Void UI",
+  "WolfHUD",
+  "WolfHUD-master",
+  "PocoHud3",
+  "PocoHud",
+  "MUI",
+  "HoloUI",
+  "Restoration Mod",
+  "restoration-mod",
+  "Interaction Animations",
+  "VanillaHUD-Plus-master",
+  "KineticHUD",
+  "Hotline Miami HUD Reborn",
+  "Vanilla Hud Improved Pack",
+  "VHIP"
+ ],
+ "settings": {
+  "mods/saves/BeardLib_Options.txt": "json",
+  "mods/saves/DynamicSuspicionIndicators.json": "json",
+  "mods/saves/HMH.json": "json",
+  "mods/saves/NRI_PIP_Savefile.txt": "json",
+  "mods/saves/PMLH_save.txt": "json",
+  "mods/saves/PMLH_save_listsconfig.txt": "json",
+  "mods/saves/RichPresenceDefinitive.txt": "json",
+  "mods/saves/The Fixes.txt": "json",
+  "mods/saves/VanillaHUD_v3.json": "json",
+  "mods/saves/VoidUI.txt": "json",
+  "mods/saves/bag_contour.txt": "json",
+  "mods/saves/bag_contour_overrides.txt": "file",
+  "mods/saves/bai.json": "json",
+  "mods/saves/intanims_data.txt": "json",
+  "mods/saves/lobby_player_info.txt": "json",
+  "mods/saves/main_menu_music_volume.json": "json",
+  "mods/saves/blt_data.txt": "blt",
+  "ReShade.ini": "ini",
+  "ReShadePreset.ini": "ini"
+ }
+}

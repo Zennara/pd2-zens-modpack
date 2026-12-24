@@ -1,0 +1,2226 @@
+[
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "3D weapon rails",
+  "source": {
+   "type": "mws",
+   "mod": 53714,
+   "file": 105787,
+   "version": "2.2.2",
+   "size": 4461203,
+   "url": "https://storage.modworkshop.net/mods/files/53714_10026_sDEjomDt0kpMgfSLSny8vaOYJN2MPxkOWBdFnqSs.rar?filename=3D%20weapon%20rails.rar",
+   "changed": "2026-11-09T18:07:18.000000Z",
+   "sha256": "29b1be1354a74125341b3134a14cae5156c6e2d8e3e093b86eb0966252f83169"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "3D weapon rails",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 102
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Ammo Pickup Outlines When Close",
+  "source": {
+   "type": "mws",
+   "mod": 60481,
+   "file": 107251,
+   "version": "",
+   "size": 1050,
+   "url": "https://storage.modworkshop.net/mods/files/60481_55826_wuuYuslVFVzkxXcLp6KndywJQkofB1bNXGgK1BwK.zip?filename=Ammo%20Pickup%20Outlines%20When%20Close.zip",
+   "changed": "2026-12-21T03:14:24.000000Z",
+   "sha256": "e05b5c9dd32daad4873e448fb78c1ff3e6e026faf5fe51b606df90cb5abdb6ae"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Ammo Pickup Outlines When Close",
+   "changed": [
+    "units/pickups/ammo/ammo_pickup.material_config"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 1
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Clean Sight Glass",
+  "source": {
+   "type": "mws",
+   "mod": 59795,
+   "file": 105410,
+   "version": "2",
+   "size": 747586,
+   "url": "https://storage.modworkshop.net/mods/files/59795_34157_t9WMChc6lhkI9SVCeS0aWMHQ33yejhgeQN55qT6x.zip?filename=Clean%20Sight%20Glass%20V2.zip",
+   "changed": "2026-10-30T13:24:35.000000Z",
+   "sha256": "802baab0c1e4f0e05ebb0608e8760e2e8a06a1a077d04a8b0a96722d7996ea64"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Clean Sight Glass",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 5
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Consistent Equipment Textures",
+  "source": {
+   "type": "mws",
+   "mod": 57612,
+   "file": 99598,
+   "version": "1.2.1",
+   "size": 34651684,
+   "url": "https://storage.modworkshop.net/mods/files/57612_131268_PZxgmEQlvYoGGA5mxhjXvLildemlc5uUhO4VIqm0.rar?filename=Consistent%20Equipment%20Textures.rar",
+   "changed": "2026-07-24T02:12:48.000000Z",
+   "sha256": "204e0de402f6a5714cca1128edf96db29a2e733968e61eaa40d7414a0442cbfd"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Consistent Equipment Textures",
+   "changed": [],
+   "missing": [
+    "units/payday2/equipment/gen_equipment_medicbag/gen_equipment_medicbag.object"
+   ],
+   "extra": [],
+   "same_names": 17
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "DOOM Inspired MASK Equip",
+  "source": {
+   "type": "mws",
+   "mod": 40198,
+   "file": 58431,
+   "version": "",
+   "size": 36230,
+   "url": "https://storage.modworkshop.net/mods/files/download_9058_1667784574_82c111534989dac8cf997fd70518648f.zip?filename=DOOM%20Inspired%20Helmet%20Equip.zip.zip",
+   "changed": "2024-11-27T21:20:49.000000Z",
+   "sha256": "59ea17717120055d09667f743714f80f99f1b591d4ead6a1e42be35cf86daa0d"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "DOOM Inspired Helmet Equip",
+   "changed": [],
+   "missing": [
+    "anims/fps/unarmed/helmet_equip.animation"
+   ],
+   "extra": [
+    "anims/fps/unarmed/mask_equip.animation"
+   ],
+   "same_names": 1
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Dorps Blood Decals v2",
+  "source": {
+   "type": "mws",
+   "mod": 39220,
+   "file": 55930,
+   "version": "",
+   "size": 347016,
+   "url": "https://storage.modworkshop.net/mods/files/download_38327_1661156507_0eb5e219262e543ac1fc14ce3eb356c5.zip?filename=Dorps%20Blood%20Decals%20v2.zip.zip",
+   "changed": "2024-11-27T02:06:18.000000Z",
+   "sha256": "0920bbc405083ab90c848ddae12db6a1ed7b223a0217cfc762be9f938c481c5b"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Dorps Blood Decals v2",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "HD Arbiter",
+  "source": {
+   "type": "mws",
+   "mod": 58678,
+   "file": 102340,
+   "version": "",
+   "size": 43641792,
+   "url": "https://storage.modworkshop.net/mods/files/58678_120531_V6zsMENjJNGbc724zo820kC7N6AbAcKNJSXc8OCH.7z?filename=HD%20Arbiter.7z",
+   "changed": "2026-09-03T11:22:46.000000Z",
+   "sha256": "2bb68db260fb0bd6eae107e4b9f5e0ea94402e5783fdd259afaed46d4c6cb579"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "HD Arbiter",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 23
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "HD Contraband",
+  "source": {
+   "type": "mws",
+   "mod": 58560,
+   "file": 102009,
+   "version": "2",
+   "size": 114758016,
+   "url": "https://storage.modworkshop.net/mods/files/58560_120531_MTE17toEP3q7pFzbyRAPJXzWHrkS9Ww0xtANYNMv.zip?filename=HD%20Contraband.zip",
+   "changed": "2026-12-23T04:05:07.000000Z",
+   "sha256": "1de264bdfa47b388aff1b1cc98451444c58dc9999503ca9dcc6b554c557ca11f"
+  },
+  "tried": [],
+  "bad": 13,
+  "diff": {
+   "inside": "HD Contraband",
+   "changed": [
+    "main.xml",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/barrel_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/charge_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/fg_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/flash_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/gas_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/grip_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/lower_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/m203_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/mag_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/sights_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/stock_df.texture",
+    "units/pd2_dlc_chico/weapons/wpn_fps_ass_contraband_pts/upper_df.texture"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 70
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "HD Six Seven",
+  "source": {
+   "type": "mws",
+   "mod": 58719,
+   "file": 102451,
+   "version": "1.0.1",
+   "size": 64964670,
+   "url": "https://storage.modworkshop.net/mods/files/58719_120531_QPDtGuLhWuD9cULryNvl6QRCLWfbPSS8bRo4jYDP.7z?filename=HD%20Six%20Seven.7z",
+   "changed": "2026-09-05T10:36:04.000000Z",
+   "sha256": "6ba109d1a72610902983c8857d8145ca9c8441cf2e309353b1336eabf0d91da6"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "HD Six Seven",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 14
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "HD Some Masks",
+  "source": {
+   "type": "mws",
+   "mod": 58726,
+   "file": 102467,
+   "version": "1",
+   "size": 29016258,
+   "url": "https://storage.modworkshop.net/mods/files/58726_120531_X9QTeFsnbonuF5tKOPIjuD2u5JDZGSjwB9mLtny3.7z?filename=HD%20Some%20Masks.7z",
+   "changed": "2026-09-05T13:17:55.000000Z",
+   "sha256": "d99d603a2b3e3d64cb2b38199da548f97cd65e078cfd842757f9017400e145e3"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "HD Some Masks",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 16
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "HD Throwables",
+  "source": {
+   "type": "mws",
+   "mod": 58722,
+   "file": 102459,
+   "version": "1",
+   "size": 24354684,
+   "url": "https://storage.modworkshop.net/mods/files/58722_120531_gns7hcjU6JowlUzhI7S4j8ZXZKllHaLvkYgKFF6r.7z?filename=HD%20Throwables.7z",
+   "changed": "2026-09-05T11:19:30.000000Z",
+   "sha256": "8db4537b2d9e312e8ebfd401c7d2aea9f0cdf1d35fa8553a22055a1bb8c28da3"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "HD Throwables",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 21
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Heister - FPS Gloves in TPS",
+  "source": {
+   "type": "mws",
+   "mod": 40378,
+   "file": 104839,
+   "version": "2.0.7",
+   "size": 41047996,
+   "url": "https://storage.modworkshop.net/mods/files/40378_31157_MelKUPFRgS5eL8Yuhc4riMnP7JSyBcgjqCMFJCjo.zip?filename=Heister%20-%20FPS%20Gloves%20in%20TPS.zip",
+   "changed": "2026-10-18T23:55:04.000000Z",
+   "sha256": "5f69d9cfd74592e726593c0964061433be0d2bd97ccef11e0da3fa605cd9e1a0"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Heister - FPS Gloves in TPS",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 105
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Hotline Miami Menu",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/Eightaan/mod_updates/raw/master/HotlineMiamiHud/HotlineMiamiMenu.zip",
+   "size": 4137791,
+   "sha256": "ffccb219eb70f4239c637386699d62d52ec51f97f864bbe8b1bfbf31a9743dbe"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Hotline Miami Menu",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 36
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Moving Pump-Action Shotgun Bolt",
+  "source": {
+   "type": "mws",
+   "mod": 41224,
+   "file": 106207,
+   "version": "2",
+   "size": 180632,
+   "url": "https://storage.modworkshop.net/mods/files/41224_10026_PByoNfDRIoJGRydax6MtfVKR0KrscAksu6gdU9mM.rar?filename=Moving%20Pump-Action%20Shotgun%20Bolt.rar",
+   "changed": "2026-11-20T18:06:39.000000Z",
+   "sha256": "b9f0ceecc3aa7ee203c43f3342274b213afc78c1d93978e9e7a92a53703fec36"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Moving Pump-Action Shotgun Bolt",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 19
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Old pd2_env_mid_day restoration",
+  "source": {
+   "type": "mws",
+   "mod": 56044,
+   "file": 94539,
+   "version": "",
+   "size": 4391,
+   "url": "https://storage.modworkshop.net/mods/files/56044_20635_O1x2dWSp05DyzPfxj3hVOg8n98MrWkWdIQUOGfYl.1pd2_env_mid_dayrestoration.zip?filename=Pre-U242.zip",
+   "changed": "2026-04-12T07:55:14.000000Z",
+   "sha256": "5e07eb2a4f92e313b58eeb9f6f0bc97bd184c4db3c6699a09ac20b727b561ef0"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Old pd2_env_mid_day restoration",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 1
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Old pd2_env_night restoration",
+  "source": {
+   "type": "mws",
+   "mod": 37963,
+   "file": 94538,
+   "version": "",
+   "size": 4374,
+   "url": "https://storage.modworkshop.net/mods/files/37963_20635_PpO8ssme9ObW79wIOHxvjUTq7C5keYKXQVRriXR7.zip?filename=Old%20pd2_env_night%20restoration.zip",
+   "changed": "2026-04-12T07:47:07.000000Z",
+   "sha256": "7a1d58cee623bdb8a76db88fac2b25a49cef438e64ed00c6403c472f1c987f19"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Old pd2_env_night restoration",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 1
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "PAYDAY 2 Tactical Vests - Enhanced Textures",
+  "source": {
+   "type": "mws",
+   "mod": 58063,
+   "file": 100794,
+   "version": "",
+   "size": 30283046,
+   "url": "https://storage.modworkshop.net/mods/files/58063_121062_gPpgpYmuoWuagrO0OCQifHqCGYiT9yC4rLnkqwja.zip?filename=PAYDAY%202%20Tactical%20Vests%20-%20Enhanced%20Textures.zip",
+   "changed": "2026-07-18T17:19:03.000000Z",
+   "sha256": "f4213846ad891d5fad5f641c0b05ba3c8158388eb6ab7a6e4496c148093dc1b2"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "PAYDAY 2 Tactical Vests - Enhanced Textures",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "PAYDAY 2 The Payday Crew - Enhanced Textures",
+  "source": {
+   "type": "mws",
+   "mod": 57820,
+   "file": 101137,
+   "version": "1.3",
+   "size": 325562236,
+   "url": "https://storage.modworkshop.net/mods/files/57820_121062_XxSrTlkeKCxyV7JZwS2nVHLWftFrgBXu2lpytDOn.rar?filename=Payday%20Crew%20-%20Enhanced%20Textures.rar",
+   "changed": "2026-07-29T06:23:34.000000Z",
+   "sha256": "71be46400e85d28702bd9f302374b82207851c88a200695c087c1d0a40395975"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "PAYDAY 2 The Payday Crew - Enhanced Textures",
+   "changed": [],
+   "missing": [
+    "units/pd2_dlc_myh/characters/npc_criminals_myh/npc_criminal_myh_head_df.texture"
+   ],
+   "extra": [],
+   "same_names": 55
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Re-Texture Project",
+  "source": {
+   "type": "url",
+   "url": "https://drive.usercontent.google.com/download?id=161x-iRflG9vHt4d1PulVIQqIjot434fS&export=download&confirm=t",
+   "size": 1126629944,
+   "sha256": "3519be3249cd15fabc8eef56b75467e233ee3d9d6a5bba9cd4b638f07aa59249"
+  },
+  "tried": [],
+  "bad": 42,
+  "diff": {
+   "inside": "{Re-Texture Project with Menu and Cursor etc",
+   "changed": [
+    "units/pickups/ammo/ammo_pickup_df.texture",
+    "units/pickups/ammo/ammo_pickup_nm.texture"
+   ],
+   "missing": [
+    "effects/decals/blood_splatter/splatter_decal_df.texture",
+    "effects/decals/blood_splatter/splatter_decal_nm.texture",
+    "environments/cubemaps/cubemap_disco.texture",
+    "environments/cubemaps/cubemap_gold.texture",
+    "environments/cubemaps/cubemap_mall_int.texture",
+    "environments/cubemaps/cubemap_nightclub_int.texture",
+    "environments/cubemaps/cubemap_silver.texture",
+    "guis/bd_baselayer.texture",
+    "guis/textures/controller.texture",
+    "guis/textures/crimenet_map.texture",
+    "guis/textures/crimenet_map_vignette.texture",
+    "guis/textures/game_small_logo.texture",
+    "guis/textures/loading/loading_bg.texture",
+    "guis/textures/menu_title_screen.texture",
+    "guis/textures/mouse_pointer.texture",
+    "guis/textures/pd2/menu_backdrop/bd_baselayer.texture",
+    "guis/textures/pd2/menu_backdrop/bd_light.texture",
+    "guis/textures/pd2/menu_backdrop/bd_particles.texture",
+    "instructions for removing files.txt",
+    "units/menu/menu_scene/menu_background_pattern.texture",
+    "units/menu/menu_scene/menu_cylinder_logo.texture",
+    "units/menu/menu_scene/menu_cylinder_smoke.texture",
+    "units/menu/menu_scene/menu_cylinder_smoke_tile.texture",
+    "units/payday2/architecture/com_int_gallery/com_int_gallery_df.texture",
+    "units/payday2/characters/shared_textures/vest_big_01_df.texture",
+    "units/payday2/equipment/gen_equipment_tripmine/tripmine_df.texture",
+    "units/payday2/equipment/ind_interactable_hardcase_loot/money_df.texture",
+    "units/payday2/pickups/gen_pku_gold/gen_pku_gold.model",
+    "units/payday2/pickups/gen_pku_gold/gen_pku_gold.obj",
+    "units/payday2/pickups/gen_pku_gold/gen_pku_gold_pattern_uv.obj",
+    "units/payday2/props/bnk_prop_vault_loot/bnk_prop_vault_loot_special_gold.model",
+    "units/payday2/props/bnk_prop_vault_loot/bnk_prop_vault_loot_value_d.model",
+    "units/payday2/props/bnk_prop_vault_loot/bnk_prop_vault_loot_value_g.model",
+    "units/payday2/props/hlm_prop_map/hlm_prop_map_df.texture",
+    "units/payday2/props/off_prop_appliance_monitor/screen_il.texture",
+    "units/pickups/ammo/1024x1024/ammo_pickup_df.texture",
+    "units/pickups/ammo/1024x1024/ammo_pickup_nm.texture",
+    "units/pickups/ammo/512x512/ammo_pickup_df.texture",
+    "units/pickups/ammo/512x512/ammo_pickup_nm.texture",
+    "units/world/props/office/magazinerack/office_magazinerack_df.texture"
+   ],
+   "extra": [],
+   "same_names": 573
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Restoration Mod Blood Effects",
+  "source": {
+   "type": "mws",
+   "mod": 38685,
+   "file": 54641,
+   "version": "",
+   "size": 112609,
+   "url": "https://storage.modworkshop.net/mods/files/download_38327_1658642737_81cf8f87efc0e20a986cffa2b637a772.zip?filename=Restoration%20Mod%20Blood%20Effects.zip.zip",
+   "changed": "2024-11-25T00:40:06.000000Z",
+   "sha256": "cd2ffe519dd71e4b8014dbaf0137d5bffe893383c741160f845bc0749f33ddae"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Restoration Mod Blood Effects",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 12
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Visual Fixes & Tweaks",
+  "source": {
+   "type": "mws",
+   "mod": 37161,
+   "file": 103935,
+   "version": "v1.7.8.4",
+   "size": 269515462,
+   "url": "https://storage.modworkshop.net/mods/files/37161_38327_QKBpe5MzVBp6yMlSKm5eqM7dDbIt2xtIiNX7K28H.zip?filename=Visual%20Fixes%20%20Tweaks.zip",
+   "changed": "2026-10-01T20:52:40.000000Z",
+   "sha256": "a7b69430c49f149b9959a4d5294129fa82cfa33f7861c518e89a9373ef3c2109"
+  },
+  "tried": [],
+  "bad": 36,
+  "diff": {
+   "inside": "Visual Fixes & Tweaks",
+   "changed": [],
+   "missing": [
+    "units/payday2/characters/npc_criminal_female_1/mtr_fem1.material_config",
+    "units/payday2/characters/npc_criminal_female_1/mtr_fem1_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_chains.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_chains_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_dallas.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_dallas_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_dragan.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_dragan_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_hoxton.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_hoxton_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_jimmy.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_jimmy_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_jiro.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_jiro_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_john_wick.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_john_wick_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_old_hoxton.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_old_hoxton_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_sokol.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_sokol_cc.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_wolf.material_config",
+    "units/payday2/characters/npc_criminals_suit_1/mtr_wolf_cc.material_config",
+    "units/pd2_dlc_bonnie/characters/npc_criminal_bonnie/mtr_bonnie.material_config",
+    "units/pd2_dlc_bonnie/characters/npc_criminal_bonnie/mtr_bonnie_cc.material_config",
+    "units/pd2_dlc_chico/characters/npc_criminals_terry/mtr_criminal_terry.material_config",
+    "units/pd2_dlc_chico/characters/npc_criminals_terry/mtr_criminal_terry_cc.material_config",
+    "units/pd2_dlc_ecp/characters/npc_criminals_ecp_female/mtr_criminal_ecp_female.material_config",
+    "units/pd2_dlc_ecp/characters/npc_criminals_ecp_female/mtr_criminal_ecp_female_cc.material_config",
+    "units/pd2_dlc_ecp/characters/npc_criminals_ecp_male/mtr_criminal_ecp_male.material_config",
+    "units/pd2_dlc_ecp/characters/npc_criminals_ecp_male/mtr_criminal_ecp_male_cc.material_config",
+    "units/pd2_dlc_joy/characters/npc_criminals_joy_1/mtr_criminal_joy_1.material_config",
+    "units/pd2_dlc_joy/characters/npc_criminals_joy_1/mtr_criminal_joy_1_cc.material_config",
+    "units/pd2_dlc_myh/characters/npc_criminals_myh/mtr_criminal_myh.material_config",
+    "units/pd2_dlc_myh/characters/npc_criminals_myh/mtr_criminal_myh_cc.material_config",
+    "units/pd2_dlc_wild/characters/npc_criminals_wild_1/mtr_criminal_wild_1.material_config",
+    "units/pd2_dlc_wild/characters/npc_criminals_wild_1/mtr_criminal_wild_1_cc.material_config"
+   ],
+   "extra": [],
+   "same_names": 3501
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "AI_Teammate_Name_Tags",
+  "source": {
+   "type": "mws",
+   "mod": 60070,
+   "file": 106405,
+   "version": "2.3",
+   "size": 3693,
+   "url": "https://storage.modworkshop.net/mods/files/60070_233789_eQh6knObNTikqfq9OPcQz4OadokQU5ZJeh1cH3n3.zip?filename=AI%20Teammate%20Name%20Tags.zip",
+   "changed": "2026-11-25T23:38:40.000000Z",
+   "sha256": "c2eb84331f49f1b2986c713473d7fd1a1bfa2722e489d3135b0462108b364e96"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "AI_Teammate_Name_Tags",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 5
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Alphasort Mods",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/AlphasortMods.zip",
+   "size": 8586,
+   "sha256": "917bd155a9267bb5b91e6a441a5bb1e6aa0acf0a9d70e046451487e0b97716e6"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Alphasort Mods",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Anticrash",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/Anticrash.zip",
+   "size": 18325,
+   "sha256": "e6f8dd22a42b58541a6661517b14f0c998bbee350631a0c948755377fc3a4f37"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Anticrash",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 15
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Auto Fire Sound Fix",
+  "source": {
+   "type": "mws",
+   "mod": 20403,
+   "file": 102212,
+   "version": "1.83",
+   "size": 10074,
+   "url": "https://storage.modworkshop.net/mods/files/20403_1356_v50V3UEnb8NXR3YaDpe1nBM4UtVJaEyppqerpA0M.zip?filename=AFSF2-master.zip",
+   "changed": "2026-08-31T21:33:52.000000Z",
+   "sha256": "8d577870183547dfb125e8d9d0cd34cb7f3a1b90236e7884f93caf3a2ef6b58b"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "AFSF2-master",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 4
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Bag Contour",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/BagContour.zip",
+   "size": 19675,
+   "sha256": "14a591717e0518f019a4e9beccff5102a16475bec84e510635a7a6b295718baf"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Bag Contour",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 20
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "BeardLib",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/diesel-modding/PAYDAY-2-BeardLib/releases/download/5.1.3/BeardLib.zip",
+   "size": 322471,
+   "sha256": "b4ecf29b4073c46b956c6937a2d012c61d7320c9409f5d2043c2ba6c8f0ac92a"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "BeardLib",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 158
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Better Assault Indicator",
+  "source": {
+   "type": "mws",
+   "mod": 22712,
+   "file": 106843,
+   "version": "r179",
+   "size": 233514,
+   "url": "https://storage.modworkshop.net/mods/files/22712_52338_o8qEQqen3aPHm6FL4uzXTq9wY9OCeyF8haR2mgqy.zip?filename=BAI.zip",
+   "changed": "2026-12-09T09:56:35.000000Z",
+   "sha256": "76b45775fbfaede30a65f080784ab42465ec4d668aeb7098f333a95da7bf7c15"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Better Assault Indicator",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 124
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Better Melee Animation",
+  "source": {
+   "type": "mws",
+   "mod": 26768,
+   "file": 34900,
+   "version": "",
+   "size": 75277,
+   "url": "https://storage.modworkshop.net/mods/files/download_34389_1609585391_b59afffd2ed846abd07aeff531729c2c.zip?filename=Better%20Melee%20Animation.zip.zip",
+   "changed": "2024-11-27T16:34:12.000000Z",
+   "sha256": "3899552ff0dd7957357dcc89adc4a638bc0ceb15f47d6d5d5e0441dfaae62b27"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Better Melee Animation",
+   "changed": [
+    "hook/meleemods.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 5
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Celer",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/Celer.zip",
+   "size": 104619,
+   "sha256": "ba77721f733f108639c936bd800fa8b354f4b2c29035d4bd40d6ad7d2fdbf72a"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Celer",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 96
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Civilian ! Marker for Drop-ins",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/CivilianMarkerForDropins.zip",
+   "size": 6850,
+   "sha256": "e90a6c891c4afefd6397a349a8ae18e709714b2b398ea0131fc12c3182c0113d"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Civilian ! Marker for Drop-ins",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 4
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "ClientsideStealth",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/perry519/ClientsideStealth/releases/download/v1.0.1/ClientsideStealth.zip",
+   "size": 242576,
+   "sha256": "f95e1b2a117199d5ac6761ae417d9cf339cbf5b88eda6f4f681a462597cff6ff"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "ClientsideStealth",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 173
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "DeadObjectGuard",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/methamphetaminelab/DeadObjectGuard/archive/refs/heads/main.zip",
+   "size": 4005,
+   "sha256": "b1aac94ff8a969f79eb80a01dd8172a2b1be66f215e426360ec245b9afdfeabb"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "DeadObjectGuard-main",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 3
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Difficulty Screen Animation",
+  "source": {
+   "type": "mws",
+   "mod": 20020,
+   "file": 7332,
+   "version": "",
+   "size": 1835,
+   "url": "https://storage.modworkshop.net/mods/files/download_314_1495606321_090800c19aec433b53f7b8d10a76ce0d.zip?filename=Difficulty%20Screen%20Animation.zip",
+   "changed": "2024-11-27T06:37:33.000000Z",
+   "sha256": "7a01548251b8f61d86802da1bc4347a787ff4ec7c6876e462788b2e2187383d6"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "Difficulty Screen Animation",
+   "changed": [
+    "hudblackscreen.lua",
+    "mod.txt"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Drag and Drop Inventory",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/DragDropInventory.zip",
+   "size": 10679,
+   "sha256": "9d1a24b5d6af42f6c2a73a97623aa0817bcbbca37e25a575f2e748225c27a559"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Drag and Drop Inventory",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "DragonsBreath",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Drop-in Desync Fix",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Dynamic Weapon Animations",
+  "source": {
+   "type": "mws",
+   "mod": 45913,
+   "file": 87701,
+   "version": "",
+   "size": 3952,
+   "url": "https://storage.modworkshop.net/mods/files/45913_138446_9O2Lt1Vg4DCBiMRppzTsBFJdkd6dnGJumC8iRPXm.rar?filename=Dynamic%20Weapon%20Animations.rar",
+   "changed": "2025-08-12T18:32:49.000000Z",
+   "sha256": "01da385f134d3bc9e618bbc28977628704e1ebd3359626b43884d7c85bd2fc55"
+  },
+  "tried": [
+   {
+    "url": "https://storage.modworkshop.net/mods/files/45913_138446_lH2LrA325274mB1i7aT2FhYkhzBtrbbxV15ghARi.txt?filename=PerfectViewModel_Options.txt",
+    "error": "cannot unpack: ERROR: E:\\Odin\\scratch\\payday2\\modpack\\cache\\mws85547\nCannot open the file as archive\n\n"
+   }
+  ],
+  "bad": 1,
+  "diff": {
+   "inside": "Dynamic Weapon Animations",
+   "changed": [
+    "hooks/fpcameraplayerbase.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 4
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "DynamicSuspicionIndicators",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/perry519/DynamicSuspicionIndicators/releases/download/v2.0.1/DynamicSuspicionIndicators.zip",
+   "size": 99467,
+   "sha256": "fa63ef6fa1232524f0b0e3d009641aa559e3480ea5f6a5d38b07dbb548cf6e98"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "DynamicSuspicionIndicators",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 55
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Easy Reconnect",
+  "source": {
+   "type": "mws",
+   "mod": 58079,
+   "file": 100828,
+   "version": "1.0.2",
+   "size": 4862,
+   "url": "https://storage.modworkshop.net/mods/files/58079_228213_ICe8vlhCc8IUGhD5gjgXAB22q7bxpQpsXdXC9FPZ.2.zip?filename=Easy%20Reconnect.zip",
+   "changed": "2026-07-19T13:02:49.000000Z",
+   "sha256": "39b850c3ae76f2c577b3ef549afe0b50909f9ec1280732fd9774c10356b69eae"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Easy Reconnect",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Enhanced Hitmarkers",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/EnhancedHitmarkers.zip",
+   "size": 37890,
+   "sha256": "73bc76ac84596b4dc04745dac7d3f76cbdafd7a080ab96db30db390ab59e9b58"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Enhanced Hitmarkers",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 42
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Extra Profiles and Skill Sets",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/ncakes/PD2-Extra-Profiles-and-Skill-Sets/releases/download/v3.0.1/Extra-Profiles-and-Skill-Sets_v3.0.1.zip",
+   "size": 18975,
+   "sha256": "369d4265b006d0c91f0deb7b8fe5fe842a09336b016f06b6c510870f76b309f1"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Extra Profiles and Skill Sets",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 22
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Fading Contour",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/FadingContour.zip",
+   "size": 16097,
+   "sha256": "ab238c4be7acde87122e797d9fcbf61a746e68eb106f5f8dfa98ff87e30fbc64"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Fading Contour",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 15
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "FirstPersonBody",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Fix Blackscreen",
+  "source": {
+   "type": "mws",
+   "mod": 50665,
+   "file": 81808,
+   "version": "",
+   "size": 12921,
+   "url": "https://storage.modworkshop.net/mods/files/50665_132048_Oi5edETUaLVLsZFzGqKDOdAcePoqBOgZeTIljkF1.rar?filename=Fix%20Blackscreen.rar",
+   "changed": "2024-12-29T14:54:36.000000Z",
+   "sha256": "e27c5c5bef972589d97eb5550b85aca0edb2ce8d31e94ba9ec9b4651b61b7a5b"
+  },
+  "tried": [],
+  "bad": 3,
+  "diff": {
+   "inside": "Fix Blackscreen",
+   "changed": [
+    "hello.lua",
+    "mod.txt"
+   ],
+   "missing": [
+    "blackscreenhelp.png"
+   ],
+   "extra": [],
+   "same_names": 3
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Fixed Crosskill sights and STRYK slide",
+  "source": {
+   "type": "mws",
+   "mod": 60069,
+   "file": 106584,
+   "version": "1.0.1",
+   "size": 731,
+   "url": "https://storage.modworkshop.net/mods/files/60069_10026_uyPsgrXsjUB2jItpBmzoCr4qzRxv7lawvnmBFdDl.rar?filename=Fixed%20Crosskill%20sights%20and%20STRYK%20slide.rar",
+   "changed": "2026-11-30T02:25:58.000000Z",
+   "sha256": "f0e585506c05400a81f85fc73d6452cd2abdf9396421787e938809aa30c85353"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Fixed Crosskill sights and STRYK slide",
+   "changed": [
+    "mod.txt"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Hawk",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/Hizuho/Hawk-Complete-Sound-Pack/releases/download/17.7/Hawk.zip",
+   "size": 380118822,
+   "sha256": "f8320fe1e5811d529e6c3e7312d4e5371f340ac809e8856d2d038fe1b6ece766"
+  },
+  "tried": [],
+  "bad": 6,
+  "diff": {
+   "inside": "Hawk",
+   "changed": [
+    "main.xml",
+    "readme.txt",
+    "soundbanks/weapon_com5.bnk",
+    "soundbanks/weapon_g36.bnk",
+    "soundbanks/weapon_minigun.bnk",
+    "version.txt"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 232
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Hawk Fix",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Hawks's Faithful Weapon Preview Reworked",
+  "source": {
+   "type": "mws",
+   "mod": 59654,
+   "file": 104994,
+   "version": "1.0.0",
+   "size": 231890,
+   "url": "https://storage.modworkshop.net/mods/files/59654_231127_1zEfNMvdbkw6kOp9qodihcf4EUwPoL2XucGM4uTU.zip?filename=1.zip",
+   "changed": "2026-10-22T08:22:46.000000Z",
+   "sha256": "223825ab1d162d6f55e43c3e54a0722d39e307a1c5a06419c04c53fedc459b50"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Hawks's Faithful Weapon Preview Reworked",
+   "changed": [],
+   "missing": [],
+   "extra": [
+    "cache/118c825d6d46f43b_1797840227_8.tga",
+    "cache/155db8f9f9aa9f39_1797825685_1.tga",
+    "cache/155db8f9f9aa9f39_1797827202_7.tga",
+    "cache/155db8f9f9aa9f39_1797827468_16.tga",
+    "cache/155db8f9f9aa9f39_1797832784_2.tga",
+    "cache/155db8f9f9aa9f39_1797835252_3.tga",
+    "cache/155db8f9f9aa9f39_1797835275_4.tga",
+    "cache/1717d7398d78849d_1797827210_15.tga",
+    "cache/1bd408c01559231c_1797835829_8.tga",
+    "cache/1bd408c01559231c_1797836037_13.tga",
+    "cache/1bd408c01559231c_1797837889_2.tga",
+    "cache/1bd408c01559231c_1797838064_4.tga",
+    "cache/1bd408c01559231c_1797838179_6.tga",
+    "cache/1cc95ccfeda305e5_1797848501_1.tga",
+    "cache/40dff69c6b32ede2_1797827207_12.tga",
+    "cache/40dff69c6b32ede2_1797832777_1.tga",
+    "cache/4d5a3d1c6200fecc_1797827200_5.tga",
+    "cache/54ebf33a41a36d90_1797827194_1.tga",
+    "cache/54ebf33a41a36d90_1797840327_9.tga",
+    "cache/54ebf33a41a36d90_1797840364_10.tga",
+    "cache/6e3a0b482ca89c3a_1797827206_11.tga",
+    "cache/6e3a0b482ca89c3a_1797827632_17.tga",
+    "cache/6e3a0b482ca89c3a_1797846671_1.tga",
+    "cache/6e3a0b482ca89c3a_1797894768_1.tga",
+    "cache/6e3a0b482ca89c3a_1797899930_1.tga",
+    "cache/78b9f8d5d1fafacd_1797845933_3.tga",
+    "cache/810ae3247f7298f4_1797827203_8.tga",
+    "cache/81260e6c479b76ee_1797827198_4.tga",
+    "cache/81260e6c479b76ee_1797845653_1.tga",
+    "cache/86287ac34809ad99_1797835531_7.tga",
+    "cache/86287ac34809ad99_1797835871_10.tga",
+    "cache/86287ac34809ad99_1797835890_11.tga",
+    "cache/86287ac34809ad99_1797835921_12.tga",
+    "cache/86287ac34809ad99_1797836043_14.tga",
+    "cache/86287ac34809ad99_1797837860_1.tga",
+    "cache/86287ac34809ad99_1797837925_3.tga",
+    "cache/86287ac34809ad99_1797838144_5.tga",
+    "cache/86287ac34809ad99_1797840087_7.tga",
+    "cache/86287ac34809ad99_1797845703_2.tga",
+    "cache/86287ac34809ad99_1797848634_3.tga",
+    "cache/86287ac34809ad99_1798003924_1.tga",
+    "cache/86287ac34809ad99_1798007038_1.tga",
+    "cache/8d5ab628399ed292_1797835193_1.tga",
+    "cache/8d5ab628399ed292_1797835199_2.tga",
+    "cache/9d2025b1279cd745_1797827196_2.tga",
+    "cache/9eee893ed1b564de_1797898088_2.tga",
+    "cache/9eee893ed1b564de_1797898094_3.tga",
+    "cache/afee9b3f1b61cee1_1797827205_10.tga",
+    "cache/afee9b3f1b61cee1_1797848522_2.tga",
+    "cache/bf9efb551d0d4fcf_1797835457_6.tga",
+    "cache/c56bff945ff68466_1798005481_1.tga",
+    "cache/c56bff945ff68466_1798008992_1.tga",
+    "cache/c84ae57a3bcf0eaa_1797827209_14.tga",
+    "cache/c84ae57a3bcf0eaa_1797835322_5.tga",
+    "cache/cdb586f7ce5e8fcb_1797898161_4.tga",
+    "cache/ce403446f3ee47ae_1797898041_1.tga",
+    "cache/d1313fd5e8c6328f_1797827197_3.tga",
+    "cache/dbd7d823b7126165_1797835852_9.tga",
+    "cache/dcb71b870cb243a7_1797827208_13.tga",
+    "cache/df66486eac9cec72_1797827201_6.tga",
+    "cache/fb7b6aab0b9a3d15_1797827204_9.tga",
+    "cache/index.json",
+    "native/native.log"
+   ],
+   "same_names": 33
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Hotline Miami Hud",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/Eightaan/mod_updates/raw/master/HotlineMiamiHud/HotlineMiamiHud.zip",
+   "size": 4529456,
+   "sha256": "b3b9ea9680b2ef7adcfe9a71cad5a559705a79b5e95b6a592b4361645abe9e85"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Hotline Miami Hud",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 149
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Infamy in Lobby",
+  "source": {
+   "type": "mws",
+   "mod": 41881,
+   "file": 78511,
+   "version": "",
+   "size": 1496,
+   "url": "https://storage.modworkshop.net/mods/files/41881_59722_x65U9RSXGpfk0BGiHpUP7dwDNYnl0LssylKFKJ63.zip?filename=Infamy%20in%20Lobby.zip.zip",
+   "changed": "2024-11-27T19:31:57.000000Z",
+   "sha256": "ef72120dee9330da1560e27f477cc38c3797d5d2ee99a6d76c39f5b09c039af6"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "Infamy in Lobby",
+   "changed": [
+    "infamy.lua",
+    "mod.txt"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Intro Cinematics",
+  "source": {
+   "type": "mws",
+   "mod": 27164,
+   "file": 65166,
+   "version": "",
+   "size": 16961549,
+   "url": "https://storage.modworkshop.net/mods/files/27164_31613_CDyk41FkS8fWXvxSaFXnWVgMRK3PtOoFLN5yLgow.zip?filename=introcinematics128.zip.zip",
+   "changed": "2024-11-27T22:34:31.000000Z",
+   "sha256": "62a09f6f082e99f9b3d52f8868d00b94268c244c232ed6a8faaaf125a4aeb1c2"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "introcinematics128",
+   "changed": [
+    "main.xml",
+    "mod.txt"
+   ],
+   "missing": [],
+   "extra": [
+    "lua/zen_portal_override.lua"
+   ],
+   "same_names": 140
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Less Inaccurate Weapon Laser",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/LessInaccurateWeaponLaser.zip",
+   "size": 8581,
+   "sha256": "d7875224601d63f7f0036eab9862d2beae3eb2536536b9f8dbc83bc7c9eab9bd"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Less Inaccurate Weapon Laser",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Lobby & Join Fixes",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Lobby Player Info",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/LobbyPlayerInfo.zip",
+   "size": 41386,
+   "sha256": "b9df9a6de54612d4add74eb5b1acd95fcfd06833418093f8ffa2ab24c7e82f78"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Lobby Player Info",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 24
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Main Menu Music Volume",
+  "source": {
+   "type": "mws",
+   "mod": 58062,
+   "file": 100797,
+   "version": "1.1.0",
+   "size": 2834,
+   "url": "https://storage.modworkshop.net/mods/files/58062_228213_rgibgQqh3v4VO5JgylDlXMX8GAjqwIjAP37NBVU8.zip?filename=Main%20Menu%20Music%20Volume.zip",
+   "changed": "2026-07-18T18:14:30.000000Z",
+   "sha256": "c40322f3dfdf489ba83bd18c260a2d8f2eec0c4fcf74a317a701155aee751eea"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Main Menu Music Volume",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 3
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "More Weapon Stats",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/MoreWeaponStats.zip",
+   "size": 40551,
+   "sha256": "e6612f3e9e534256eab6dd7fc88530238ef28c7c6b101dc17d4cfed88a9b8983"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "More Weapon Stats",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 21
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Moving Hammer on All Pistols",
+  "source": {
+   "type": "mws",
+   "mod": 60177,
+   "file": 106483,
+   "version": "",
+   "size": 424763,
+   "url": "https://storage.modworkshop.net/mods/files/60177_10026_YpKut86t3GSL7cQKEh3YNHfsntAK13J10dw5NfF7.rar?filename=Moving%20Hammer%20on%20All%20Pistols.rar",
+   "changed": "2026-11-27T19:29:32.000000Z",
+   "sha256": "075ce2d8e5d7f139d6dbd341fbf0db6a46caed0136083947695d8ff793123953"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Moving Hammer on All Pistols",
+   "changed": [
+    "hooks/weaponfactorytweakdata.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 101
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "MultipleWeaponModRows",
+  "source": {
+   "type": "mws",
+   "mod": 39375,
+   "file": 59297,
+   "version": "",
+   "size": 190726,
+   "url": "https://storage.modworkshop.net/mods/files/download_55123_1670835694_d58741796040b0d482aa919a1d29ee39.zip?filename=MultipleWeaponModRows_1.3.zip.zip",
+   "changed": "2024-11-27T19:19:23.000000Z",
+   "sha256": "80c19726f6ffeaae6a106690208340697775f064aa210f2e3e14376c95924484"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "MultipleWeaponModRows",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Network Crash Guards",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "No Duplicated Bullets",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/NoDuplicatedBullets.zip",
+   "size": 7758,
+   "sha256": "7ecb9392427d41d215bc2ce6df774f033cb805b81857d8b1725ddd998c39d28e"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "No Duplicated Bullets",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 5
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "OutfitStreamFix",
+  "source": {
+   "type": "url",
+   "url": "https://gitlab.com/payday2-mods/outfitstreamfix/-/archive/master/outfitstreamfix-master.zip",
+   "size": 19197,
+   "sha256": "021f7e658b08ae722d427cd246a6dbf86c38c2d143bf6f2274f0220eac3aa98a"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "OutfitStreamFix-master-0d364f94f28727eef17a45cb8faa44713cb6cf95",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 12
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "PD2 Native Bloom Controller",
+  "source": {
+   "type": "mws",
+   "mod": 58474,
+   "file": 101799,
+   "version": "",
+   "size": 21098,
+   "url": "https://storage.modworkshop.net/mods/files/58474_67658_6WoYuEu2xn0q0GKcQVO3KEHyn4HWhgVFWCqqJRMB.2_Lifecycle_Hardening.zip?filename=PD2_Native_Bloom_Controller_v0.zip",
+   "changed": "2026-08-18T02:03:41.000000Z",
+   "sha256": "769ba0862b039bf77d328fce9e1acb9f046dee79b563549fca1ff6eb9f84f975"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "PD2 Native Bloom Controller",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 16
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "PD3 Interaction Animations",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "PD3InteractMerged",
+  "source": {
+   "type": "mws",
+   "mod": 56153,
+   "file": 97684,
+   "version": "v1.7",
+   "size": 20026,
+   "url": "https://storage.modworkshop.net/mods/files/56153_160061_O5fTL3XeYf56ppyfIbUxRFa3jmmHe3gkNJ61bmir.zip?filename=PD3InteractMerged.zip",
+   "changed": "2026-05-21T02:32:18.000000Z",
+   "sha256": "d4aa0a24980587f4f51b2f1a9af63ac9a34a0a1748d64f3ec25babde6c85d111"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "PD3InteractMerged",
+   "changed": [
+    "hooks/hudinteraction.lua",
+    "hooks/hudmanager.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 12
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Pager Contour",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/PagerContour.zip",
+   "size": 7679,
+   "sha256": "f2a959914b403854ba7dde48a4d3f8cf37e9985de3b78d1cc6e01678db9ed80c"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Pager Contour",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Payday2_Flamethrower_Loop_Fix",
+  "source": {
+   "type": "mws",
+   "mod": 58606,
+   "file": 102113,
+   "version": "",
+   "size": 2038,
+   "url": "https://storage.modworkshop.net/mods/files/58606_230240_xgearZrNgEhv3lm3TEdbELJCT2XHNyLRnMCPzfLj.rar?filename=PD2FlamethrowerLoopFix.rar",
+   "changed": "2026-08-30T00:07:30.000000Z",
+   "sha256": "12c3ce529a9f82260f8b2da0b5bb80210126e86cfbd3202c301e1b2ec08a0f48"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Payday2_Flamethrower_Loop_Fix",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 4
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Peer mod list highlighter",
+  "source": {
+   "type": "mws",
+   "mod": 39250,
+   "file": 107151,
+   "version": "3.7.32",
+   "size": 24372,
+   "url": "https://storage.modworkshop.net/mods/files/39250_127748_Jdriqbay6mEMT7KSwkwpdSnIxyjd1PgObaQPP7Pc.zip?filename=PMLH_3_7_32.zip",
+   "changed": "2026-12-18T19:11:30.000000Z",
+   "sha256": "97fe5d22e344ab35558b682d1f3d88a14387dfb96dd1863d82e0b37281fa0cd6"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Peer mod list highlighter",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 11
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "PiP Scopes",
+  "source": {
+   "type": "mws",
+   "mod": 58907,
+   "file": 103822,
+   "version": "v1.6",
+   "size": 880217,
+   "url": "https://storage.modworkshop.net/mods/files/58907_4945_IkvwujSFkvrNFYvGF22MPdZPECsfCy6V5Crz6suT.6.zip?filename=PiP%20Scopes%20v1.6.zip",
+   "changed": "2026-09-28T11:19:47.000000Z",
+   "sha256": "b3e5675fd4db363dd9cc0069a800ba87a03e309cb0809379d6906e5d46b9e886"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "PiP Scopes",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 21
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Profile Character Saver",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/hypnessofficial/Character-Saving/archive/refs/heads/main.zip",
+   "size": 6008,
+   "sha256": "28816288965b82be8121503210f342a6b1f36d2cb371ce80dbdbf5deac8be388"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Character-Saving-main",
+   "changed": [],
+   "missing": [],
+   "extra": [
+    "version.txt"
+   ],
+   "same_names": 9
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "QuickKeyboardInput",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/QuickKeyboardInput.zip",
+   "size": 13630,
+   "sha256": "6816bb835254009938163d5b698cc4c60df9ad5d31273b70da1a32137034730f"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "QuickKeyboardInput",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 5
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Rack and Reload",
+  "source": {
+   "type": "mws",
+   "mod": 58927,
+   "file": 103004,
+   "version": "1.0.1",
+   "size": 7904,
+   "url": "https://storage.modworkshop.net/mods/files/58927_1356_KrDghk3LI1imnqX4iH624JbWL05SQVGGu32gxHaE.zip?filename=Rack%20and%20Reload.zip",
+   "changed": "2026-09-17T00:19:40.000000Z",
+   "sha256": "bc501e7eebac60dfed9ef175b24b8daf93e5c010118cce8854442f69dc0663c2"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Rack and Reload",
+   "changed": [
+    "playerstandard.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 3
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Radial Menu Vocalizer",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/Buurazu/Radial-Menu-Vocalizer/raw/main/Radial%20Menu%20Vocalizer.zip",
+   "size": 78320,
+   "sha256": "f5b156e8015bea1be4f666247441d59ce3bdd332af436f3a7e4610af6bea31ec"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "Radial Menu Vocalizer",
+   "changed": [
+    "common.lua",
+    "radialmenus/menuofmenus.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 59
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "RandomHeistButton",
+  "source": {
+   "type": "mws",
+   "mod": 53580,
+   "file": 103009,
+   "version": "0.2",
+   "size": 446815,
+   "url": "https://storage.modworkshop.net/mods/files/53580_102300_cGrOt6Hhi4JzTWhfE7EWaGOmfFTIUDUZDFR0CLeg.zip?filename=RandomHeistButton.zip",
+   "changed": "2026-09-17T06:16:16.000000Z",
+   "sha256": "b4d8eff49b55cbaae9a7168c35d02726e01b0d9401f5280a454672152afd1d91"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "RandomHeistButton",
+   "changed": [
+    "hooks/narrativetweakdata.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Refresh Rate Option",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/Jamemes/Refresh-Rate-Option/archive/refs/heads/main.zip",
+   "size": 1480,
+   "sha256": "ef79b56ad8db53bbe64141e8e1afd24815ed31d0f2b05a88baf0bf291eb41d37"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Refresh-Rate-Option-main",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Reset Inventory Profiles",
+  "source": {
+   "type": "mws",
+   "mod": 25990,
+   "file": 82304,
+   "version": "",
+   "size": 9214,
+   "url": "https://storage.modworkshop.net/mods/files/25990_1356_VSo5otRjPihYIc7XpDAQwvftx6O2RpnonFigUVHz.zip?filename=Reset%20Inventory%20Profiles.zip",
+   "changed": "2025-01-25T01:33:11.000000Z",
+   "sha256": "aec12ef942826b4216136634b959e646d535498670c95d767319dcce13500550"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Reset Inventory Profiles",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 5
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Resmod NPC Weapons",
+  "source": {
+   "type": "mws",
+   "mod": 55491,
+   "file": 101430,
+   "version": "",
+   "size": 8063099,
+   "url": "https://storage.modworkshop.net/mods/files/55491_138923_xmyl6J7jbE1P1AFkiXUTSIVYo6siiGPDRILlRKsh.zip?filename=Resmod%20NPC%20Weapons.zip",
+   "changed": "2026-08-06T02:48:50.000000Z",
+   "sha256": "e65e303c880c00028d60c8b1fb06abcb68d7e9f2932443cf55d7490c19496644"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Resmod NPC Weapons",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 95
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Rich Presence Definitive",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/Hater-mater/PD2-RichPresenceDefinitive/releases/download/refs%2Fheads%2Fmain/pd2rpd.zip",
+   "size": 33823,
+   "sha256": "42a09dae01d156a61f0862d250896fba894afb43cbd4bf2804a5fe8f5db41f12"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Rich Presence Definitive",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 19
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Saw Helper",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/SawHelper.zip",
+   "size": 7660,
+   "sha256": "5c045376d679b2b8dbc03cb2f17055fcb7cb2debd15d063a012532304957a918"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Saw Helper",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 4
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Search Inventory",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/SearchInventory.zip",
+   "size": 10677,
+   "sha256": "4bef419761bbb6f0686ead913c997c0625dd7e4094d1152113dbcd10fbba695e"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Search Inventory",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 5
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Show Mask in Outfit Screen",
+  "source": {
+   "type": "mws",
+   "mod": 26002,
+   "file": 22086,
+   "version": "",
+   "size": 923,
+   "url": "https://storage.modworkshop.net/mods/files/download_1076_1573931255_72cb8df619e4f6147d704337de1a6f3d.zip?filename=Show%20Mask%20in%20Outfit%20Screen.zip.zip",
+   "changed": "2024-11-27T14:04:10.000000Z",
+   "sha256": "a1a6c772f3ccf0eaa3486d818ea14831386c8726b93ac646c69435af395195a6"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Show Mask in Outfit Screen",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Show Remaining Level XP",
+  "source": {
+   "type": "mws",
+   "mod": 38457,
+   "file": 107226,
+   "version": "2.0.2",
+   "size": 1408,
+   "url": "https://storage.modworkshop.net/mods/files/38457_52338_fmKas6O4cgEziGiurbJGvbeEN7kKJ5qTPoDkcvCR.zip?filename=remainingxp_v2.zip",
+   "changed": "2026-12-20T09:16:37.000000Z",
+   "sha256": "3ba07c964caa10beba5295f221e0b18935951cf96b0aa9457e78f135025c8411"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "remainingxp_v2",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Show Restart Button on Briefing Screen",
+  "source": {
+   "type": "mws",
+   "mod": 53405,
+   "file": 87686,
+   "version": "",
+   "size": 894,
+   "url": "https://storage.modworkshop.net/mods/files/53405_212230_6PmA7R5VazBJk61ZLwQYuEU89y9CsH8bKMPlW86E.zip?filename=Show%20Restart%20Button%20on%20Briefing%20Screen.zip",
+   "changed": "2025-08-11T14:39:52.000000Z",
+   "sha256": "b921cf4155d44c590859dbd9de273c96b2e49d32dc883c672ece277de6f1d6a8"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Show Restart Button on Briefing Screen",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Simple Backups",
+  "source": {
+   "type": "mws",
+   "mod": 59002,
+   "file": 105365,
+   "version": "1.0",
+   "size": 14460,
+   "url": "https://storage.modworkshop.net/mods/files/59002_223717_6OsETxVt652If3r67d3BMCiQAsjR6hS46SZeqC93.zip?filename=Simple%20Backups.zip",
+   "changed": "2026-10-29T19:34:39.000000Z",
+   "sha256": "da385992a7a78cfa369313fafedf7c347b6fed3f17a217a412c9bbfbf45b9ba4"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Simple Backups",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 4
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Simple Mod Updater",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/SimpleModUpdater.zip",
+   "size": 22071,
+   "sha256": "50a594040fe42e23f31d576f8c3c624347333203ba553db729fa7a6dca0799c5"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Simple Mod Updater",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 20
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Skip Startup Intros",
+  "source": {
+   "type": "mws",
+   "mod": 58068,
+   "file": 100798,
+   "version": "1.0.0",
+   "size": 717,
+   "url": "https://storage.modworkshop.net/mods/files/58068_228213_HtV6GPFoRsaUbLCH2d8iDLCSPIBhxKvlKxEfS6L4.zip?filename=Skip%20Startup%20Intros.zip",
+   "changed": "2026-07-18T18:11:55.000000Z",
+   "sha256": "75faa2f5e1b11684144332b2cc9ca6e076bab6ea3ba5adb4624f3d341b55fa28"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Skip Startup Intros",
+   "changed": [
+    "mod.txt"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Stop the crimespree loss on crash",
+  "source": {
+   "type": "mws",
+   "mod": 19568,
+   "file": 1592,
+   "version": "",
+   "size": 9425,
+   "url": "https://storage.modworkshop.net/mods/files/download_1923_1504383941_fa2194609768d271aa2c870bb28ddd5a.zip?filename=Stop%20the%20crimespree%20loss%20on%20crash.zip",
+   "changed": "2024-11-27T16:36:47.000000Z",
+   "sha256": "3caa668a5a9b297c3f783eaeb2dbaa3816a83424d4096475c9dd7b5d8473c068"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Stop the crimespree loss on crash",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 3
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Tactical Callout Engine",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Teammate Direction Indicator",
+  "source": {
+   "type": "mws",
+   "mod": 59932,
+   "file": 105917,
+   "version": "1.1",
+   "size": 7340,
+   "url": "https://storage.modworkshop.net/mods/files/59932_194533_DLaWoRCWo6QyGiz7EBGw9wWqDOjsuO1o2nWf2ZRz.zip?filename=Teammate%20Direction%20Indicator.zip",
+   "changed": "2026-11-13T12:37:22.000000Z",
+   "sha256": "f1f8aa39dd56212e742e41b37fec1a3107f93baf6f731b8b3e5b07eca6990702"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Teammate Direction Indicator",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 4
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "The Fixes",
+  "source": {
+   "type": "mws",
+   "mod": 23732,
+   "file": 107316,
+   "version": "33.3.1",
+   "size": 64113,
+   "url": "https://storage.modworkshop.net/mods/files/23732_52338_tnTu4JBLZiYpUSwIKreKrLzDjJy4VjeHHaJq31dG.zip?filename=TheFixes.zip",
+   "changed": "2026-12-22T16:39:00.000000Z",
+   "sha256": "694f25dd1a49cd30c96d58d02d4c8ba3b352162fe83419c556b85df996f69b2f"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "The Fixes",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 92
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "TranslucentMissionBriefingGUI",
+  "source": {
+   "type": "mws",
+   "mod": 26849,
+   "file": 105310,
+   "version": "0.0.2.8",
+   "size": 20939,
+   "url": "https://storage.modworkshop.net/mods/files/26849_17040_ImZ8xWetJEeV4x7ZSiFCqh9tltlEhHjnXz4wQsrJ.zip?filename=TranslucentMissionBriefingGUI.zip",
+   "changed": "2026-10-28T16:10:03.000000Z",
+   "sha256": "0a343f0028b1624ab6dc5e12b21b0a1d4228201594342af8a04ca4e1130690ca"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "TranslucentMissionBriefingGUI",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 14
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Unlimited Enemy Render Distance",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "VanillaHUD Plus",
+  "source": {
+   "type": "url",
+   "url": "https://gitlab.com/steam-test1/alternative-updates/-/raw/main/update/vanhudplus.zip",
+   "size": 1612067,
+   "sha256": "1d9cb25ab38afa102b13ec0736ba07e91efbb19fb9c20166bc70e91e21ebcf97"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "VanillaHUD Plus",
+   "changed": [
+    "lua/hudlist.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 91
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Void UI Hotline",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Weapon Holsters",
+  "source": {
+   "type": "url",
+   "url": "https://updates.hoppip.at/pd2-weapon-holsters/download",
+   "size": 29606,
+   "sha256": "c7086479c3f4eb96b583a25f3826159e8ba7142f8cf022056a08f872fae73d83"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "pd2-weapon-holsters-master",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 5
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Weapon Shadows",
+  "source": {
+   "type": "url",
+   "url": "https://updates.hoppip.at/pd2-weapon-shadows/download",
+   "size": 45535,
+   "sha256": "d02ff6e9363e27da74c0bf51b819cb57f699331df105af64cb5ecc139d23b998"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "pd2-weapon-shadows-master",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 15
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Yet Another Flashlight",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/YetAnotherFlashlight.zip",
+   "size": 13891,
+   "sha256": "5e205f7e7aea5a048d1962607afc8c76b86e4447977a372e2394e01112c91a1d"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Yet Another Flashlight",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Zen XAudio Setup",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Zen's Crew Loadout Previews",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Zen's Faithful Mask Preview",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Zen's Hotline Scoreboard",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Zen's Intimidated Outlines",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Zen's Mod Updater",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "base",
+  "source": {
+   "type": "mws",
+   "mod": 58345,
+   "file": 105428,
+   "version": "1.5.3",
+   "size": 164372,
+   "url": "https://storage.modworkshop.net/mods/files/58345_3972_7FrQ5LhDQZ5En4gII0PQEz22AfopZsR0MZmkkM88.zip?filename=PAYDAY2-SuperBLT-Lua.zip",
+   "changed": "2026-10-30T20:16:11.000000Z",
+   "sha256": "203f60e6b9e9877e2ed613c2dd6c0b9c6ee60577452b51188c1d02821097a9e8"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "base",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 87
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "pd2-crashfixes",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/hcxdjkjk/pd2-crashfixes/archive/refs/heads/main.zip",
+   "size": 92309,
+   "sha256": "89dcedf3c68df3039466fd6b1197a14b4f1f84817d0cc758c47849bced739ab1"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "pd2-crashfixes-main",
+   "changed": [
+    "supermod.xml"
+   ],
+   "missing": [
+    "lua/entry.lua"
+   ],
+   "extra": [],
+   "same_names": 62
+  }
+ }
+]

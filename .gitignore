@@ -1,0 +1,5 @@
+dist/
+installer/bin/
+installer/obj/
+__pycache__/
+installer/7zip/
