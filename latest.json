@@ -1,16 +1,16 @@
 {
- "version": "1.0.0.0",
+ "version": "1.0.1.1",
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
- "notes": "First version of the modpack.",
+ "notes": "Fixes the download of two mods.",
  "manifest": {
-  "asset": "v1.0.0.0/manifest.json.gz",
-  "sha256": "88556eb36f0f45580941ebc5653caed46a212c6d6847fce5f2008d14449ed827",
-  "size": 502510
+  "asset": "v1.0.1.1/manifest.json.gz",
+  "sha256": "446f5a33c48646761684265de5308adb3b5f01724ee9a461bbc63891629912cc",
+  "size": 502506
  },
  "installer": {
-  "version": "1.0.0.0",
-  "asset": "v1.0.0.0/ZensModpackSetup.exe",
-  "sha256": "8029bdabe205751ac418b7a60170a08c39c7b75c22935bc3b8f2844c8fe2a535",
+  "version": "1.0.1.1",
+  "asset": "v1.0.1.1/ZensModpackSetup.exe",
+  "sha256": "5f3538f556d83605001fddeae13feb3ab18cee1c6231a19ddf529e2ae86352a0",
   "size": 2536960
  }
 }
