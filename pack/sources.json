@@ -5,19 +5,21 @@
   "source": {
    "type": "mws",
    "mod": 53714,
-   "file": 105787,
-   "version": "2.2.2",
-   "size": 4461203,
-   "url": "https://storage.modworkshop.net/mods/files/53714_10026_sDEjomDt0kpMgfSLSny8vaOYJN2MPxkOWBdFnqSs.rar?filename=3D%20weapon%20rails.rar",
-   "changed": "2026-11-09T18:07:18.000000Z",
-   "sha256": "29b1be1354a74125341b3134a14cae5156c6e2d8e3e093b86eb0966252f83169"
+   "file": 107475,
+   "version": "V2.3",
+   "size": 4495298,
+   "url": "https://storage.modworkshop.net/mods/files/53714_10026_cRYkuc4rewOnFyDgAKig5zuTVTqugImeGeyoKhJP.rar?filename=3D%20weapon%20rails.rar",
+   "changed": "2026-12-25T23:55:03.000000Z",
+   "sha256": "ef71e653060bf5cb66356549c1ea214b7a2df2e1e61e8e5d9eadb3838fd82805"
   },
   "tried": [],
-  "bad": 0,
+  "bad": 1,
   "diff": {
    "inside": "3D weapon rails",
    "changed": [],
-   "missing": [],
+   "missing": [
+    "units/pd2_dlc_xm26/weapons/wpn_fps_snp_perry_pts/extras/wpn_fps_snp_perry_extra_mount.model"
+   ],
    "extra": [],
    "same_names": 102
   }
@@ -49,6 +51,29 @@
  },
  {
   "dir": "assets/mod_overrides",
+  "folder": "Better Boost Icons",
+  "source": {
+   "type": "mws",
+   "mod": 24808,
+   "file": 67344,
+   "version": "",
+   "size": 15687,
+   "url": "https://storage.modworkshop.net/mods/files/24808_20837_83XBh1x2d7cxU03ksa3JQxhOzIh8dL7JmXU6z9aX.zip?filename=Better%20Boost%20Icons.zip.zip",
+   "changed": "2024-11-25T08:27:13.000000Z",
+   "sha256": "9a115d87528c69428d5e3e127a58cdf3ec32d8097623b46dbc308485c677d3c5"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Better Boost Icons",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 11
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
   "folder": "Clean Sight Glass",
   "source": {
    "type": "mws",
@@ -69,6 +94,12 @@
    "extra": [],
    "same_names": 5
   }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Clear Sights (Aimpoint and Combat Sight)",
+  "source": null,
+  "tried": []
  },
  {
   "dir": "assets/mod_overrides",
@@ -120,29 +151,6 @@
     "anims/fps/unarmed/mask_equip.animation"
    ],
    "same_names": 1
-  }
- },
- {
-  "dir": "assets/mod_overrides",
-  "folder": "Dorps Blood Decals v2",
-  "source": {
-   "type": "mws",
-   "mod": 39220,
-   "file": 55930,
-   "version": "",
-   "size": 347016,
-   "url": "https://storage.modworkshop.net/mods/files/download_38327_1661156507_0eb5e219262e543ac1fc14ce3eb356c5.zip?filename=Dorps%20Blood%20Decals%20v2.zip.zip",
-   "changed": "2024-11-27T02:06:18.000000Z",
-   "sha256": "0920bbc405083ab90c848ddae12db6a1ed7b223a0217cfc762be9f938c481c5b"
-  },
-  "tried": [],
-  "bad": 0,
-  "diff": {
-   "inside": "Dorps Blood Decals v2",
-   "changed": [],
-   "missing": [],
-   "extra": [],
-   "same_names": 2
   }
  },
  {
@@ -285,6 +293,104 @@
  },
  {
   "dir": "assets/mod_overrides",
+  "folder": "Hollywood Shootout Muzzle Flashes",
+  "source": {
+   "type": "mws",
+   "mod": 12606,
+   "file": 64747,
+   "version": "1.7.2",
+   "size": 221499,
+   "url": "https://storage.modworkshop.net/mods/files/12606_2439_x5gakldwCcwdQmZXPQMaVtbsKhglqnYkim0WDpax.zip?filename=The%20Hollywood%20Shootout%20Mod.zip.zip",
+   "changed": "2024-11-27T22:25:00.000000Z",
+   "sha256": "715019f4b1f0566c72bc2e32538d0d4eacc272ad4cfae4a5cbecc50eb74382e6"
+  },
+  "tried": [],
+  "bad": 74,
+  "diff": {
+   "inside": "The Hollywood Shootout Mod",
+   "changed": [],
+   "missing": [
+    "effects/payday2/particles/character/puke.effect",
+    "effects/payday2/particles/character/taser_hittarget.effect",
+    "effects/payday2/particles/character/taser_stop.effect",
+    "effects/payday2/particles/character/taser_thread.effect",
+    "effects/payday2/particles/destruction/des_glass_small.effect",
+    "effects/payday2/particles/destruction/des_paper.effect",
+    "effects/payday2/particles/destruction/dest_bus_bank.effect",
+    "effects/payday2/particles/explosions/bag_explosion.effect",
+    "effects/payday2/particles/explosions/dynamite_explosion.effect",
+    "effects/payday2/particles/explosions/fire/dripping_fire.effect",
+    "effects/payday2/particles/explosions/fire/fastburn_debri.effect",
+    "effects/payday2/particles/explosions/fire/smoke_afterburn.effect",
+    "effects/payday2/particles/explosions/flamethrower.effect",
+    "effects/payday2/particles/explosions/flamethrower_nosel.effect",
+    "effects/payday2/particles/explosions/flamethrower_pilot.effect",
+    "effects/payday2/particles/explosions/grenade_explosion.effect",
+    "effects/payday2/particles/explosions/lights/flamethrower_light.effect",
+    "effects/payday2/particles/explosions/lights/molotov_light.effect",
+    "effects/payday2/particles/explosions/molotov_grenade.effect",
+    "effects/payday2/particles/explosions/molotov_grenade_enemy_on_fire.effect",
+    "effects/payday2/particles/explosions/molotov_grenade_enemy_on_fire_5s.effect",
+    "effects/payday2/particles/explosions/molotov_grenade_enemy_on_fire_7s.effect",
+    "effects/payday2/particles/explosions/molotov_grenade_enemy_on_fire_9s.effect",
+    "effects/payday2/particles/explosions/molotov_grenade_enemy_on_fire_endless.effect",
+    "effects/payday2/particles/explosions/shapecharger_explosion.effect",
+    "effects/payday2/particles/explosions/sparks/sparks.effect",
+    "effects/payday2/particles/explosions/trail_explosion.effect",
+    "effects/payday2/particles/explosions/vehicle_explosion.effect",
+    "effects/payday2/particles/fire/thermite.effect",
+    "effects/payday2/particles/fire/thermite_long_burn.effect",
+    "effects/payday2/particles/impacts/blood/blood_impact_a.effect",
+    "effects/payday2/particles/impacts/blood/blood_tendrils.effect",
+    "effects/payday2/particles/impacts/bullet_burn/bullet_burn_spark.effect",
+    "effects/payday2/particles/impacts/bullet_burn/heavy_bullet_burn_spark.effect",
+    "effects/payday2/particles/impacts/ceramic_impact_pd2.effect",
+    "effects/payday2/particles/impacts/cloth_impact_pd2.effect",
+    "effects/payday2/particles/impacts/cloth_stuffed_impact_pd2.effect",
+    "effects/payday2/particles/impacts/concrete_explosion_impact_pd2.effect",
+    "effects/payday2/particles/impacts/concrete_impact_pd2.effect",
+    "effects/payday2/particles/impacts/dirt_explosion_impact_pd2.effect",
+    "effects/payday2/particles/impacts/glass_impact_pd2.effect",
+    "effects/payday2/particles/impacts/grass_impact_pd2.effect",
+    "effects/payday2/particles/impacts/marble_impact_pd2.effect",
+    "effects/payday2/particles/impacts/metal_explosion_impact_pd2.effect",
+    "effects/payday2/particles/impacts/metal_impact_pd2.effect",
+    "effects/payday2/particles/impacts/saw_metal_impact_pd2.effect",
+    "effects/payday2/particles/impacts/shotgun_explosive_round.effect",
+    "effects/payday2/particles/impacts/small_particles/dark_particles.effect",
+    "effects/payday2/particles/impacts/small_particles/feather_particles.effect",
+    "effects/payday2/particles/impacts/small_particles/heavy_swat_cloth_particles.effect",
+    "effects/payday2/particles/impacts/small_particles/stuffing_particles.effect",
+    "effects/payday2/particles/impacts/small_particles/thin_layer_particles.effect",
+    "effects/payday2/particles/impacts/small_particles/wood_particles.effect",
+    "effects/payday2/particles/impacts/smoke/big_smoke.effect",
+    "effects/payday2/particles/impacts/smoke/bigger_smoke.effect",
+    "effects/payday2/particles/impacts/smoke/heavy_smoke_particle.effect",
+    "effects/payday2/particles/impacts/smoke/small_smoke.effect",
+    "effects/payday2/particles/impacts/smoke/smoke_lines.effect",
+    "effects/payday2/particles/impacts/smoke/wood_smoke.effect",
+    "effects/payday2/particles/impacts/sparks/dragons_breath_hit_effect.effect",
+    "effects/payday2/particles/impacts/sparks/incendiary_hit_effect.effect",
+    "effects/payday2/particles/impacts/sparks/sparks_partical_random.effect",
+    "effects/payday2/particles/impacts/sparks/sparks_random_02_slow.effect",
+    "effects/payday2/particles/impacts/stone_explosion_impact_pd2.effect",
+    "effects/payday2/particles/impacts/stone_impact_pd2.effect",
+    "effects/payday2/particles/impacts/wood_impact_pd2.effect",
+    "effects/payday2/particles/weapons/dynamite/dynamite_spark.effect",
+    "effects/payday2/particles/weapons/dynamite/dynamite_spark_part.effect",
+    "effects/payday2/particles/weapons/grenade_smoke_trail.effect",
+    "effects/payday2/particles/weapons/hailstorm_streak.effect",
+    "effects/payday2/particles/weapons/heat/hailstorm_charge.effect",
+    "effects/payday2/particles/weapons/heat/hailstorm_heat.effect",
+    "effects/payday2/particles/weapons/rpg_smoke_trail.effect",
+    "effects/payday2/particles/weapons/shotgun/sho_muzzleflash_dragons_breath.effect"
+   ],
+   "extra": [],
+   "same_names": 55
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
   "folder": "Hotline Miami Menu",
   "source": {
    "type": "url",
@@ -323,6 +429,29 @@
    "missing": [],
    "extra": [],
    "same_names": 19
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Old Sound System - Launch",
+  "source": {
+   "type": "mws",
+   "mod": 56543,
+   "file": 103300,
+   "version": "v1.4",
+   "size": 3883,
+   "url": "https://storage.modworkshop.net/mods/files/56543_38327_hmcjf4uxiLy4OMqcfGdcjvNOUKiqTt9g5ux4QLaK.zip?filename=Old%20Sound%20System%20-%20Launch%2064-bit.zip",
+   "changed": "2026-09-20T11:19:33.000000Z",
+   "sha256": "bcfe23d8f5562118a2fed35add1f5bca2335d1a1168b869b0aa5db1e32a5f4ec"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Old Sound System - Launch",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 1
   }
  },
  {
@@ -484,6 +613,12 @@
  },
  {
   "dir": "assets/mod_overrides",
+  "folder": "Rebirth SoundPack (no gunshots)",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "assets/mod_overrides",
   "folder": "Restoration Mod Blood Effects",
   "source": {
    "type": "mws",
@@ -507,6 +642,280 @@
  },
  {
   "dir": "assets/mod_overrides",
+  "folder": "The Particle Massacre (no guns, blood or menu)",
+  "source": {
+   "type": "mws",
+   "mod": 37435,
+   "file": 87903,
+   "version": "",
+   "size": 35337716,
+   "url": "https://storage.modworkshop.net/mods/files/37435_33352_sPQmmtq4zXFVEuq2f7oBkyw9sT95LvrI588MtEjA.rar?filename=The%20Particle%20Massacre%20mod_overrides.rar",
+   "changed": "2025-08-18T00:35:15.000000Z",
+   "sha256": "41dd0aea4a1fee05e629ac8c416ebc9e73bbf789ee97adff7132ef3bc17656f5"
+  },
+  "tried": [],
+  "bad": 250,
+  "diff": {
+   "inside": "The Particle Massacre",
+   "changed": [],
+   "missing": [
+    ".settings/settings.json",
+    "core/textures/lens_dirt.texture",
+    "effects/decals/blood_splatter/e_bullet_impact_blood_03_df.texture",
+    "effects/decals/blood_splatter/e_bullet_impact_blood_03_nm.texture",
+    "effects/decals/blood_splatter/splatter_decal_df.texture",
+    "effects/decals/blood_splatter/splatter_decal_nm.texture",
+    "effects/particles/bullet_hit/flesh/bullet_hit_blood.effect",
+    "effects/particles/bullet_hit/flesh/bullet_impact_flesh_01.effect",
+    "effects/particles/bullet_hit/flesh/bullet_impact_flesh_02.effect",
+    "effects/particles/bullet_hit/flesh/bullet_impact_flesh_03.effect",
+    "effects/particles/bullet_hit/flesh/bullet_impact_flesh_04.effect",
+    "effects/particles/bullet_hit/flesh/textures/e_bullet_impact_blood_01_df.texture",
+    "effects/particles/bullet_hit/flesh/textures/e_bullet_impact_blood_02_df.texture",
+    "effects/particles/weapons/flashlight/e_gradient_radial2.texture",
+    "effects/particles/weapons/flashlight/flashlight.effect",
+    "effects/particles/weapons/flashlight/flashlight_multicolor.effect",
+    "effects/particles/weapons/flashlight/fp_flashlight.effect",
+    "effects/particles/weapons/flashlight/fp_flashlight_multicolor.effect",
+    "effects/particles/weapons/flashlight_spooky/flashlight.effect",
+    "effects/particles/weapons/flashlight_spooky/fp_flashlight.effect",
+    "effects/particles/weapons/sniper_glint_marshal.effect",
+    "effects/particles/weapons/weapon_trail.effect",
+    "effects/payday2/menu/infamous_fire.effect",
+    "effects/payday2/menu/moneyburn_menu.effect",
+    "effects/payday2/particles/impacts/blood/blood_collection_a.effect",
+    "effects/payday2/particles/impacts/blood/blood_impact_a.effect",
+    "effects/payday2/particles/impacts/blood/blood_impact_b.effect",
+    "effects/payday2/particles/impacts/blood/blood_light_red.effect",
+    "effects/payday2/particles/impacts/blood/blood_light_yellow.effect",
+    "effects/payday2/particles/impacts/blood/blood_small_dust.effect",
+    "effects/payday2/particles/impacts/blood/blood_tendrils.effect",
+    "effects/payday2/particles/weapons/308_muzzle.effect",
+    "effects/payday2/particles/weapons/357_effect_fps.effect",
+    "effects/payday2/particles/weapons/50cal_auto.effect",
+    "effects/payday2/particles/weapons/50cal_auto_fps.effect",
+    "effects/payday2/particles/weapons/50cal_browning_turret.effect",
+    "effects/payday2/particles/weapons/556_auto.effect",
+    "effects/payday2/particles/weapons/556_auto_fps.effect",
+    "effects/payday2/particles/weapons/762_auto.effect",
+    "effects/payday2/particles/weapons/762_auto_fps.effect",
+    "effects/payday2/particles/weapons/762_silence.effect",
+    "effects/payday2/particles/weapons/9mm_auto.effect",
+    "effects/payday2/particles/weapons/9mm_auto_fps.effect",
+    "effects/payday2/particles/weapons/9mm_auto_silence.effect",
+    "effects/payday2/particles/weapons/9mm_auto_silence_fps.effect",
+    "effects/payday2/particles/weapons/awp_muzzle.effect",
+    "effects/payday2/particles/weapons/bessy_muzzle.effect",
+    "effects/payday2/particles/weapons/bessy_smoke.effect",
+    "effects/payday2/particles/weapons/big_51b_auto_fps.effect",
+    "effects/payday2/particles/weapons/big_762_auto.effect",
+    "effects/payday2/particles/weapons/big_762_auto_fps.effect",
+    "effects/payday2/particles/weapons/dynamite/dynamite_spark.effect",
+    "effects/payday2/particles/weapons/dynamite/dynamite_spark_part.effect",
+    "effects/payday2/particles/weapons/fps_parts/big_fps_51b_part_a.effect",
+    "effects/payday2/particles/weapons/fps_parts/big_fps_51b_part_b.effect",
+    "effects/payday2/particles/weapons/fps_parts/big_fps_51b_part_c.effect",
+    "effects/payday2/particles/weapons/fps_parts/big_fps_51b_smoke.effect",
+    "effects/payday2/particles/weapons/fps_parts/big_fps_ball_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/big_fps_extra_long_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/big_fps_smoke_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/extra_fps_big_sparse.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_ball_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_big_flash_sniper.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_big_sparse.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_combo_light_all.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_extra_long_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_fireball.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_giant_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_small_silence_blue_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_small_silence_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_smoke_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_spark_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/fps_sparse_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/hailstorm_flat.effect",
+    "effects/payday2/particles/weapons/fps_parts/hailstorm_flat_volley.effect",
+    "effects/payday2/particles/weapons/fps_parts/muzzle_smoke_build.effect",
+    "effects/payday2/particles/weapons/fps_parts/muzzle_smoke_forward.effect",
+    "effects/payday2/particles/weapons/fps_parts/sniper_fps_extra_long_flash.effect",
+    "effects/payday2/particles/weapons/fps_parts/third_big_flash_sniper.effect",
+    "effects/payday2/particles/weapons/grenade_smoke_trail.effect",
+    "effects/payday2/particles/weapons/hailstorm_effect.effect",
+    "effects/payday2/particles/weapons/hailstorm_streak.effect",
+    "effects/payday2/particles/weapons/hailstorm_suppressed.effect",
+    "effects/payday2/particles/weapons/hailstorm_suppressed_volley.effect",
+    "effects/payday2/particles/weapons/hailstorm_volley_effect.effect",
+    "effects/payday2/particles/weapons/heat/flash.effect",
+    "effects/payday2/particles/weapons/parts/ball_flash.effect",
+    "effects/payday2/particles/weapons/parts/big_extra_long_flash.effect",
+    "effects/payday2/particles/weapons/parts/big_light.effect",
+    "effects/payday2/particles/weapons/parts/big_smoke_flash.effect",
+    "effects/payday2/particles/weapons/parts/big_sparse.effect",
+    "effects/payday2/particles/weapons/parts/big_sparse_flash.effect",
+    "effects/payday2/particles/weapons/parts/combo_light_all.effect",
+    "effects/payday2/particles/weapons/parts/distance_halo_big.effect",
+    "effects/payday2/particles/weapons/parts/distance_halo_med.effect",
+    "effects/payday2/particles/weapons/parts/distance_halo_small.effect",
+    "effects/payday2/particles/weapons/parts/extra_big_sparse.effect",
+    "effects/payday2/particles/weapons/parts/extra_long_flash.effect",
+    "effects/payday2/particles/weapons/parts/long_flash.effect",
+    "effects/payday2/particles/weapons/parts/medium_light.effect",
+    "effects/payday2/particles/weapons/parts/small_silence_blue_flash.effect",
+    "effects/payday2/particles/weapons/parts/small_silence_flash.effect",
+    "effects/payday2/particles/weapons/parts/small_smoke_flash.effect",
+    "effects/payday2/particles/weapons/parts/smoke_flash.effect",
+    "effects/payday2/particles/weapons/parts/sparse_flash.effect",
+    "effects/payday2/particles/weapons/parts/uneven_light.effect",
+    "effects/payday2/particles/weapons/rpg_smoke_trail.effect",
+    "effects/payday2/particles/weapons/saw/sawing.effect",
+    "effects/payday2/particles/weapons/shells/shell_556.effect",
+    "effects/payday2/particles/weapons/shells/shell_556_lmg.effect",
+    "effects/payday2/particles/weapons/shells/shell_762_lmg.effect",
+    "effects/payday2/particles/weapons/shells/shell_9mm.effect",
+    "effects/payday2/particles/weapons/shells/shell_awp.effect",
+    "effects/payday2/particles/weapons/shells/shell_shak.effect",
+    "effects/payday2/particles/weapons/shells/shell_slug.effect",
+    "effects/payday2/particles/weapons/shells/shell_slug_g2.effect",
+    "effects/payday2/particles/weapons/shells/shell_slug_semi.effect",
+    "effects/payday2/particles/weapons/shells/shell_sniper.effect",
+    "effects/payday2/particles/weapons/shells/shell_sniper_9mm.effect",
+    "effects/payday2/particles/weapons/shells/shell_sniper_m95.effect",
+    "effects/payday2/particles/weapons/shotgun/sho_muzzleflash_dragons_breath.effect",
+    "effects/payday2/particles/weapons/shotgun/sho_muzzleflash_hornet.effect",
+    "effects/payday2/particles/weapons/shotgun/sho_muzzleflash_rip.effect",
+    "effects/payday2/particles/weapons/shotgun/sho_sparks_rip.effect",
+    "effects/payday2/particles/weapons/streaks/big_light_streak.effect",
+    "effects/payday2/particles/weapons/streaks/hailstorm_gyrojet_streak.effect",
+    "effects/payday2/particles/weapons/streaks/light_streak.effect",
+    "effects/payday2/particles/weapons/streaks/long_streak.effect",
+    "effects/payday2/particles/weapons/tkb_muzzle.effect",
+    "effects/payday2/particles/weapons/tkb_suppressed.effect",
+    "effects/textures/blood_impacts_df.texture",
+    "units/menu/menu_scene/menu_background_pattern.texture",
+    "units/menu/menu_scene/menu_cylinder_smoke.texture",
+    "units/menu/menu_scene/menu_cylinder_smoke_tile.texture",
+    "units/payday2/props/cfo_blood/cfo_blood_df.texture",
+    "units/payday2/props/gen_prop_blood/gen_prop_blood_1_df.texture",
+    "units/payday2/props/gen_prop_blood/gen_prop_blood_4_df.texture",
+    "units/payday2/props/hlm_prop_bombstrapped/scorch_df.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_10_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_10_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_10_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_10_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_1_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_1_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_1_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_1_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_2_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_2_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_2_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_2_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_3_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_3_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_3_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_3_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_4_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_4_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_4_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_4_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_5_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_5_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_5_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_5_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_6_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_6_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_6_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_6_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_7_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_7_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_7_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_7_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_8_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_8_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_8_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_8_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_9_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_9_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_9_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_9_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_l_1_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_l_1_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_l_1_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_l_1_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_m_1_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_m_1_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_m_1_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_m_1_yellow_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_s_1_blue_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_s_1_green_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_s_1_il.texture",
+    "units/pd2_dlc1/weapons/wpn_effects_textures/wpn_sight_reticle_s_1_yellow_il.texture",
+    "units/pd2_dlc_bph/props/bph_prop_bloodsplatter/bph_blood_df.texture",
+    "units/pd2_dlc_bph/props/bph_prop_bloodsplatter/bph_prop_blood_1_df.texture",
+    "units/pd2_dlc_bph/props/bph_prop_bloodsplatter/bph_prop_blood_2_df.texture",
+    "units/pd2_dlc_bph/props/bph_prop_bloodsplatter/bph_prop_blood_4_df.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_11_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_11_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_11_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_11_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_12_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_12_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_12_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_12_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_13_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_13_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_13_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_13_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_14_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_14_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_14_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_14_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_15_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_15_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_15_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_15_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_16_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_16_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_16_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_16_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_17_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_17_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_17_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_17_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_18_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_18_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_18_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_18_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_19_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_19_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_19_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_19_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_20_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_20_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_20_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_20_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_21_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_21_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_21_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_21_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_22_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_22_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_22_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_22_yellow_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_23_blue_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_23_green_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_23_il.texture",
+    "units/pd2_dlc_butcher_mods/weapons/wpn_effects_textures/wpn_sight_reticle_23_yellow_il.texture",
+    "units/pd2_dlc_dinner/brushes/din_blood/din_blood_01_df.texture",
+    "units/pd2_dlc_dinner/brushes/din_blood/din_blood_02_df.texture",
+    "units/pd2_dlc_dinner/brushes/din_blood/din_blood_03_df.texture",
+    "units/pd2_dlc_dinner/brushes/din_blood/din_blood_04_df.texture"
+   ],
+   "extra": [],
+   "same_names": 467
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
   "folder": "Visual Fixes & Tweaks",
   "source": {
    "type": "mws",
@@ -519,11 +928,15 @@
    "sha256": "a7b69430c49f149b9959a4d5294129fa82cfa33f7861c518e89a9373ef3c2109"
   },
   "tried": [],
-  "bad": 36,
+  "bad": 40,
   "diff": {
    "inside": "Visual Fixes & Tweaks",
    "changed": [],
    "missing": [
+    "effects/particles/bullet_hit/glass_breakable/bullet_hit_glass_breakable.effect",
+    "effects/particles/character/player/blood_screen.effect",
+    "effects/payday2/particles/impacts/wood_impact_pd2.effect",
+    "effects/payday2/textures/shells/shell_slug_df.texture",
     "units/payday2/characters/npc_criminal_female_1/mtr_fem1.material_config",
     "units/payday2/characters/npc_criminal_female_1/mtr_fem1_cc.material_config",
     "units/payday2/characters/npc_criminals_suit_1/mtr_chains.material_config",
@@ -562,7 +975,38 @@
     "units/pd2_dlc_wild/characters/npc_criminals_wild_1/mtr_criminal_wild_1_cc.material_config"
    ],
    "extra": [],
-   "same_names": 3501
+   "same_names": 3497
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Xrano's Blood Decals",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "AI Teammates Use Heal Animation",
+  "source": {
+   "type": "mws",
+   "mod": 51600,
+   "file": 84011,
+   "version": "",
+   "size": 1290,
+   "url": "https://storage.modworkshop.net/mods/files/51600_141569_6EKaFEI3rvIGqW6foKZ7upl9bnz1sNH7CKXMfHwq.zip?filename=AI%20Teammates%20Use%20Heal%20Animation.zip",
+   "changed": "2025-03-28T19:39:36.000000Z",
+   "sha256": "1700657485e8d6c6bff553d28411bc70e940e30123fa079a9c46be0447b4f0b0"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "AI Teammates Use Heal Animation",
+   "changed": [
+    "lua/teamailogictravel.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
   }
  },
  {
@@ -571,12 +1015,12 @@
   "source": {
    "type": "mws",
    "mod": 60070,
-   "file": 106405,
-   "version": "2.3",
-   "size": 3693,
-   "url": "https://storage.modworkshop.net/mods/files/60070_233789_eQh6knObNTikqfq9OPcQz4OadokQU5ZJeh1cH3n3.zip?filename=AI%20Teammate%20Name%20Tags.zip",
-   "changed": "2026-11-25T23:38:40.000000Z",
-   "sha256": "c2eb84331f49f1b2986c713473d7fd1a1bfa2722e489d3135b0462108b364e96"
+   "file": 107279,
+   "version": "2.4",
+   "size": 6323,
+   "url": "https://storage.modworkshop.net/mods/files/60070_233789_N6nxWhXMxKqLzzJxX7jVwwwHgQl1vmgYxH8uEt2H.zip?filename=AI%20Teammate%20Name%20Tags.zip",
+   "changed": "2026-12-22T03:17:05.000000Z",
+   "sha256": "4cd54644730e44ed92c32d63b0962aa06c542fdc6600f4b6c4de8c6c94a1ded3"
   },
   "tried": [],
   "bad": 0,
@@ -585,7 +1029,7 @@
    "changed": [],
    "missing": [],
    "extra": [],
-   "same_names": 5
+   "same_names": 8
   }
  },
  {
@@ -644,6 +1088,33 @@
   "diff": {
    "inside": "AFSF2-master",
    "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 4
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "AutoGibbon's Messy Package SuperBLT Half",
+  "source": {
+   "type": "mws",
+   "mod": 22209,
+   "file": 91232,
+   "version": "",
+   "size": 20764,
+   "url": "https://storage.modworkshop.net/mods/files/22209_16567_t6k8FOGtNvv8nnYYvrOrtbJL097CschrhClTl00k.7.zip?filename=AutoGibbons%20Messy%20Package%20SuperBLT%20240.7.zip",
+   "changed": "2025-12-22T18:50:30.000000Z",
+   "sha256": "bc4d247ce0822f784974996db7784e1dbde15949d0aa2666f034abf366b94eac"
+  },
+  "tried": [],
+  "bad": 3,
+  "diff": {
+   "inside": "AutoGibbon's Messy Package SuperBLT",
+   "changed": [
+    "assets/settings/decals.decals",
+    "mod.txt",
+    "supermod.xml"
+   ],
    "missing": [],
    "extra": [],
    "same_names": 4
@@ -864,6 +1335,57 @@
  },
  {
   "dir": "mods",
+  "folder": "Drill Dig in",
+  "source": {
+   "type": "mws",
+   "mod": 35777,
+   "file": 47841,
+   "version": "",
+   "size": 1143,
+   "url": "https://storage.modworkshop.net/mods/files/download_7573_1641709589_5c47b03c0ffd2dbb72f2ad978762aa2a.zip?filename=Drill%20Dig%20in.zip.zip",
+   "changed": "2024-11-20T14:04:06.000000Z",
+   "sha256": "9f6cc43a9a48f8550ceca8c28a52a27af1de2e912d68b9044cb184ee0b94f5d5"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Drill Dig in",
+   "changed": [
+    "timergui.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Drop my Mag",
+  "source": {
+   "type": "mws",
+   "mod": 23156,
+   "file": 57153,
+   "version": "",
+   "size": 2268,
+   "url": "https://storage.modworkshop.net/mods/files/download_34389_1664330813_dae0397c307bb8bc14b7317a5f859827.zip?filename=Drop%20my%20Mag.zip.zip",
+   "changed": "2024-11-25T19:18:52.000000Z",
+   "sha256": "7da59c74c98940a47472c35ff983b8a5a467afa166c668c3784f5a77895e8345"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "Drop my Mag",
+   "changed": [
+    "hooks/cosmeticsweaponbase.lua",
+    "hooks/playerstandard.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 5
+  }
+ },
+ {
+  "dir": "mods",
   "folder": "Drop-in Desync Fix",
   "source": null,
   "tried": []
@@ -988,13 +1510,64 @@
    "sha256": "ab238c4be7acde87122e797d9fcbf61a746e68eb106f5f8dfa98ff87e30fbc64"
   },
   "tried": [],
-  "bad": 0,
+  "bad": 1,
   "diff": {
    "inside": "Fading Contour",
-   "changed": [],
+   "changed": [
+    "lua/contourext.lua"
+   ],
    "missing": [],
    "extra": [],
    "same_names": 15
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "FexGuardFix",
+  "source": {
+   "type": "mws",
+   "mod": 29796,
+   "file": 33211,
+   "version": "",
+   "size": 8474067,
+   "url": "https://storage.modworkshop.net/mods/files/download_65397_1605343592_733cfd7de296ad6115618f98c0f67131.zip?filename=FexGuardFix.zip.zip",
+   "changed": "2024-11-19T03:50:19.000000Z",
+   "sha256": "e1d94d6daaca979922780b16548afc52c19db1345d76522738680040c6d8d7e0"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "FexGuardFix",
+   "changed": [
+    "assets/units/pd2_dlc_fex/characters/ene_secret_service_fex/ene_secret_service_fex.unit",
+    "assets/units/pd2_dlc_fex/characters/ene_secret_service_fex/ene_secret_service_fex_husk.unit"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 18
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "First Person Armour",
+  "source": {
+   "type": "mws",
+   "mod": 34465,
+   "file": 44808,
+   "version": "",
+   "size": 914647,
+   "url": "https://storage.modworkshop.net/mods/files/download_8032_1633203587_2bb2252ac5818c84969c6b6ca929c36b.zip?filename=First%20Person%20Armour.zip.zip",
+   "changed": "2024-11-27T18:25:43.000000Z",
+   "sha256": "e9415858663a7c001e689996fd012dcf54fbe3e51faa3196108bcfd627139c3b"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "First Person Armour",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 9
   }
  },
  {
@@ -1027,6 +1600,29 @@
    "missing": [
     "blackscreenhelp.png"
    ],
+   "extra": [],
+   "same_names": 3
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Fix Voiceline Overlap",
+  "source": {
+   "type": "mws",
+   "mod": 38021,
+   "file": 67276,
+   "version": "",
+   "size": 10943,
+   "url": "https://storage.modworkshop.net/mods/files/38021_3972_ZzIMLPVdSwVx7PiuxHl0zQFGE2xCYl9RptAxwnCk.zip?filename=Fix%20Voiceline%20Overlap.zip.zip",
+   "changed": "2024-11-27T05:46:42.000000Z",
+   "sha256": "63da7e6f87338501c61713c3681fea5f50f31809d0b08ff8be2f654d3dde1728"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Fix Voiceline Overlap",
+   "changed": [],
+   "missing": [],
    "extra": [],
    "same_names": 3
   }
@@ -1102,6 +1698,8 @@
    "missing": [],
    "extra": [
     "cache/118c825d6d46f43b_1797840227_8.tga",
+    "cache/118c825d6d46f43b_1798090079_2.tga",
+    "cache/118c825d6d46f43b_1798333739_1.tga",
     "cache/155db8f9f9aa9f39_1797825685_1.tga",
     "cache/155db8f9f9aa9f39_1797827202_7.tga",
     "cache/155db8f9f9aa9f39_1797827468_16.tga",
@@ -1115,6 +1713,8 @@
     "cache/1bd408c01559231c_1797838064_4.tga",
     "cache/1bd408c01559231c_1797838179_6.tga",
     "cache/1cc95ccfeda305e5_1797848501_1.tga",
+    "cache/1cc95ccfeda305e5_1798330209_1.tga",
+    "cache/1cc95ccfeda305e5_1798330283_3.tga",
     "cache/40dff69c6b32ede2_1797827207_12.tga",
     "cache/40dff69c6b32ede2_1797832777_1.tga",
     "cache/4d5a3d1c6200fecc_1797827200_5.tga",
@@ -1143,6 +1743,8 @@
     "cache/86287ac34809ad99_1797848634_3.tga",
     "cache/86287ac34809ad99_1798003924_1.tga",
     "cache/86287ac34809ad99_1798007038_1.tga",
+    "cache/86287ac34809ad99_1798090060_1.tga",
+    "cache/8b522630c737251c_1798330805_6.tga",
     "cache/8d5ab628399ed292_1797835193_1.tga",
     "cache/8d5ab628399ed292_1797835199_2.tga",
     "cache/9d2025b1279cd745_1797827196_2.tga",
@@ -1150,6 +1752,7 @@
     "cache/9eee893ed1b564de_1797898094_3.tga",
     "cache/afee9b3f1b61cee1_1797827205_10.tga",
     "cache/afee9b3f1b61cee1_1797848522_2.tga",
+    "cache/b807343cb83cb1e0_1798330636_5.tga",
     "cache/bf9efb551d0d4fcf_1797835457_6.tga",
     "cache/c56bff945ff68466_1798005481_1.tga",
     "cache/c56bff945ff68466_1798008992_1.tga",
@@ -1161,6 +1764,9 @@
     "cache/dbd7d823b7126165_1797835852_9.tga",
     "cache/dcb71b870cb243a7_1797827208_13.tga",
     "cache/df66486eac9cec72_1797827201_6.tga",
+    "cache/ef11aa03fd9ec807_1798330275_2.tga",
+    "cache/ef11aa03fd9ec807_1798330287_4.tga",
+    "cache/f16d1e1e376df61c_1798093543_1.tga",
     "cache/fb7b6aab0b9a3d15_1797827204_9.tga",
     "cache/index.json",
     "native/native.log"
@@ -1170,21 +1776,25 @@
  },
  {
   "dir": "mods",
-  "folder": "Hotline Miami Hud",
+  "folder": "Immersive Dodge Sounds",
   "source": {
-   "type": "url",
-   "url": "https://github.com/Eightaan/mod_updates/raw/master/HotlineMiamiHud/HotlineMiamiHud.zip",
-   "size": 4529456,
-   "sha256": "b3b9ea9680b2ef7adcfe9a71cad5a559705a79b5e95b6a592b4361645abe9e85"
+   "type": "mws",
+   "mod": 35278,
+   "file": 46737,
+   "version": "",
+   "size": 1418162,
+   "url": "https://storage.modworkshop.net/mods/files/download_27553_1638129304_440ced766bf0a939059a0c7a1b9a8bb5.zip?filename=Immersive%20Dodge%20Sounds.zip.zip",
+   "changed": "2024-11-27T15:40:04.000000Z",
+   "sha256": "4b0797cd73ae76f04b90438cb49024465da4447fd7922ae335bd8d848913e6f4"
   },
   "tried": [],
   "bad": 0,
   "diff": {
-   "inside": "Hotline Miami Hud",
+   "inside": "Immersive Dodge Sounds",
    "changed": [],
    "missing": [],
    "extra": [],
-   "same_names": 149
+   "same_names": 83
   }
  },
  {
@@ -1239,6 +1849,34 @@
     "lua/zen_portal_override.lua"
    ],
    "same_names": 140
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Less Clones, More Face Variations - The Randomizer",
+  "source": {
+   "type": "mws",
+   "mod": 38917,
+   "file": 76761,
+   "version": "",
+   "size": 68995826,
+   "url": "https://storage.modworkshop.net/mods/files/38917_97086_29fCZdP7UQQzLy3NUBU3DpjKcWnWMgixgA8xfqIu.zip?filename=More%20Clones%20Less%20Facial%20Variations.zip",
+   "changed": "2025-05-29T10:16:11.000000Z",
+   "sha256": "b92a286d72e93c552f5f99183cf463b6f2c9d0cbefc0ab3b0648abd768187a7b"
+  },
+  "tried": [],
+  "bad": 4,
+  "diff": {
+   "inside": "Less Clones, More Face Variations - The Randomizer",
+   "changed": [
+    "assets/units/payday2/characters/ene_cop_1/ene_cop_1.sequence_manager.sblt_autoconvert",
+    "assets/units/payday2/characters/ene_murkywater_1/ene_murkywater_1.sequence_manager.sblt_autoconvert",
+    "assets/units/pd2_dlc1/characters/ene_security_gensec_1/ene_security_gensec_1.sequence_manager.sblt_autoconvert",
+    "mod.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 135
   }
  },
  {
@@ -1302,6 +1940,55 @@
   "bad": 0,
   "diff": {
    "inside": "Main Menu Music Volume",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 3
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Mark Boss Enemies",
+  "source": {
+   "type": "mws",
+   "mod": 36639,
+   "file": 49965,
+   "version": "",
+   "size": 117765,
+   "url": "https://storage.modworkshop.net/mods/files/download_81321_1648139822_3bc25f34d09497cc111254052ea55d21.zip?filename=Mark%20Boss%20Enemies.zip.zip",
+   "changed": "2022-03-24T16:37:02.000000Z",
+   "sha256": "d5866b4cb7c6ff5386925cc281921a37213b0b70656c15240e3aa13174bcfec2"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "Mark Boss Enemies",
+   "changed": [
+    "lua/charactertweakdata.lua",
+    "mod.txt"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "MarkCiv",
+  "source": {
+   "type": "mws",
+   "mod": 58030,
+   "file": 100826,
+   "version": "",
+   "size": 2540,
+   "url": "https://storage.modworkshop.net/mods/files/58030_226909_WFyT6LOifnpstwb9Scvn35EvqZs2DVWpDRewZxvc.zip?filename=MarkCiv.zip",
+   "changed": "2026-07-19T09:59:32.000000Z",
+   "sha256": "fb0d8eda62efd2604bfb720562adc044397f7ccbb14f85e5d2e1895524c84cde"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "MarkCiv",
    "changed": [],
    "missing": [],
    "extra": [],
@@ -1421,29 +2108,6 @@
  },
  {
   "dir": "mods",
-  "folder": "PD2 Native Bloom Controller",
-  "source": {
-   "type": "mws",
-   "mod": 58474,
-   "file": 101799,
-   "version": "",
-   "size": 21098,
-   "url": "https://storage.modworkshop.net/mods/files/58474_67658_6WoYuEu2xn0q0GKcQVO3KEHyn4HWhgVFWCqqJRMB.2_Lifecycle_Hardening.zip?filename=PD2_Native_Bloom_Controller_v0.zip",
-   "changed": "2026-08-18T02:03:41.000000Z",
-   "sha256": "769ba0862b039bf77d328fce9e1acb9f046dee79b563549fca1ff6eb9f84f975"
-  },
-  "tried": [],
-  "bad": 0,
-  "diff": {
-   "inside": "PD2 Native Bloom Controller",
-   "changed": [],
-   "missing": [],
-   "extra": [],
-   "same_names": 16
-  }
- },
- {
-  "dir": "mods",
   "folder": "PD3 Interaction Animations",
   "source": null,
   "tried": []
@@ -1491,6 +2155,27 @@
    "missing": [],
    "extra": [],
    "same_names": 6
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Pause Menu",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/Jamemes/Pause-Menu/archive/refs/heads/main.zip",
+   "size": 1578,
+   "sha256": "2d60e8976169b00d3da6cbbe2b31f44ae75f7e156e88c2a8f5fc11f17aa1aaab"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Pause-Menu-main",
+   "changed": [
+    "pause.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
   }
  },
  {
@@ -1560,6 +2245,29 @@
    "missing": [],
    "extra": [],
    "same_names": 21
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Preplanning Pause Info",
+  "source": {
+   "type": "mws",
+   "mod": 59848,
+   "file": 105554,
+   "version": "1.0",
+   "size": 1661,
+   "url": "https://storage.modworkshop.net/mods/files/59848_17040_oEXQMu0TTcS7Jwy8GNtr1Ydo03P0kOrlVvIqTe72.zip?filename=Preplanning%20Pause%20Info.zip",
+   "changed": "2026-11-02T18:53:18.000000Z",
+   "sha256": "f633c541b18af380c34a62e812068eda19f58c3a7ce43a7cac4e9bc4bc64a34a"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Preplanning Pause Info",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 3
   }
  },
  {
@@ -1779,6 +2487,56 @@
  },
  {
   "dir": "mods",
+  "folder": "Scrollable menus",
+  "source": {
+   "type": "mws",
+   "mod": 18991,
+   "file": 6476,
+   "version": "",
+   "size": 2014,
+   "url": "https://storage.modworkshop.net/mods/files/download_11_1490356767_0f05c5c0cfe592a0775fa1720d889ea8.zip?filename=Better%20menu%20scroll.zip",
+   "changed": "2024-11-27T05:49:47.000000Z",
+   "sha256": "b12fae7734a1117dd36a80b5cc1e8490ecb43a43c284754edc19b5bedfbc8208"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Scrollable menus",
+   "changed": [
+    "menunodegui.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Seamless Input Switch",
+  "source": {
+   "type": "mws",
+   "mod": 58517,
+   "file": 105210,
+   "version": "v1.1.1",
+   "size": 44966,
+   "url": "https://storage.modworkshop.net/mods/files/58517_219214_fqyRdBfJa26Litf2j0I9fbs1wZSADV5skPZ01mNc.zip?filename=PAYDAY2-Seamless-Input-Switch-v1.1.1.zip",
+   "changed": "2026-10-26T02:58:38.000000Z",
+   "sha256": "925711b8ae2d7cad9b2f1ab1ed9338c6cfcaf31d894c9c1150560a7be1213c49"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "Seamless Input Switch",
+   "changed": [
+    "lua/hooks/playerstandard.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 27
+  }
+ },
+ {
+  "dir": "mods",
   "folder": "Search Inventory",
   "source": {
    "type": "url",
@@ -1957,32 +2715,32 @@
  },
  {
   "dir": "mods",
-  "folder": "Tactical Callout Engine",
-  "source": null,
-  "tried": []
- },
- {
-  "dir": "mods",
-  "folder": "Teammate Direction Indicator",
+  "folder": "Streamlined NPC Lights",
   "source": {
    "type": "mws",
-   "mod": 59932,
-   "file": 105917,
-   "version": "1.1",
-   "size": 7340,
-   "url": "https://storage.modworkshop.net/mods/files/59932_194533_DLaWoRCWo6QyGiz7EBGw9wWqDOjsuO1o2nWf2ZRz.zip?filename=Teammate%20Direction%20Indicator.zip",
-   "changed": "2026-11-13T12:37:22.000000Z",
-   "sha256": "f1f8aa39dd56212e742e41b37fec1a3107f93baf6f731b8b3e5b07eca6990702"
+   "mod": 50866,
+   "file": 82351,
+   "version": "",
+   "size": 217467,
+   "url": "https://storage.modworkshop.net/mods/files/50866_55749_i4DvZCvEWem2NUTjb8trmkUMOvfQV1Nr6ctMYbss.zip?filename=Streamlined%20NPC%20Lights.zip",
+   "changed": "2025-01-26T16:08:04.000000Z",
+   "sha256": "2197f1d864e908f1abb50bc54409a3121357cf5f54e0f620e4925156e1a0216a"
   },
   "tried": [],
   "bad": 0,
   "diff": {
-   "inside": "Teammate Direction Indicator",
+   "inside": "Streamlined NPC Lights",
    "changed": [],
    "missing": [],
    "extra": [],
-   "same_names": 4
+   "same_names": 3
   }
+ },
+ {
+  "dir": "mods",
+  "folder": "Tactical Callout Engine",
+  "source": null,
+  "tried": []
  },
  {
   "dir": "mods",
@@ -2046,10 +2804,11 @@
    "sha256": "1d9cb25ab38afa102b13ec0736ba07e91efbb19fb9c20166bc70e91e21ebcf97"
   },
   "tried": [],
-  "bad": 1,
+  "bad": 2,
   "diff": {
    "inside": "VanillaHUD Plus",
    "changed": [
+    "lua/customwaypoints.lua",
     "lua/hudlist.lua"
    ],
    "missing": [],
@@ -2062,6 +2821,31 @@
   "folder": "Void UI Hotline",
   "source": null,
   "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "WeapFactoryManager Override+Forbid Caching",
+  "source": {
+   "type": "mws",
+   "mod": 55051,
+   "file": 92128,
+   "version": "1.11",
+   "size": 2801,
+   "url": "https://storage.modworkshop.net/mods/files/55051_1139_itTxIkZKZrFWCES8AJSOJKzo5gnfgpw9gM01p17R.zip?filename=WeapFactoryManager%20OverrideForbid%20Caching%201.11.zip",
+   "changed": "2026-01-22T23:50:29.000000Z",
+   "sha256": "a6619cc0b7d5dc4ae2f6bac161dc02e1cb693f249d3ac776ab6ed0bf13d8c0f0"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "WeapFactoryManager Override+Forbid Caching",
+   "changed": [
+    "peepeepoopoo.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 3
+  }
  },
  {
   "dir": "mods",
@@ -2140,12 +2924,6 @@
  },
  {
   "dir": "mods",
-  "folder": "Zen's Hotline Scoreboard",
-  "source": null,
-  "tried": []
- },
- {
-  "dir": "mods",
   "folder": "Zen's Intimidated Outlines",
   "source": null,
   "tried": []
@@ -2181,6 +2959,31 @@
  },
  {
   "dir": "mods",
+  "folder": "firestarter30secs v2",
+  "source": {
+   "type": "mws",
+   "mod": 50542,
+   "file": 90005,
+   "version": "",
+   "size": 4865,
+   "url": "https://storage.modworkshop.net/mods/files/50542_149235_giVdMWhpn0XTFmDoGbPk2EeQHG0HLy8Ys2MuGN25.zip?filename=firestarter30secs%20v2.zip",
+   "changed": "2025-10-30T04:03:05.000000Z",
+   "sha256": "071772f1e827dd27b4a47dfa49c7506abfa57657595565337cd6060ff3d6e01d"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "firestarter30secs v2",
+   "changed": [
+    "main.xml"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 3
+  }
+ },
+ {
+  "dir": "mods",
   "folder": "pd2-crashfixes",
   "source": {
    "type": "url",
@@ -2200,6 +3003,79 @@
    ],
    "extra": [],
    "same_names": 62
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "pd2_finished_time-main",
+  "source": {
+   "type": "url",
+   "url": "https://github.com/vojin154/pd2_finished_time/archive/refs/heads/main.zip",
+   "size": 6419,
+   "sha256": "f55cc6ea20213982c5056d496ec552a99ab8714d34d339c52ae88bd0a6252d60"
+  },
+  "tried": [],
+  "bad": 5,
+  "diff": {
+   "inside": "pd2_finished_time-main",
+   "changed": [
+    "hooks/contractbrokerheistitem.lua",
+    "hooks/crimenetcontractgui.lua",
+    "hooks/ingamecontractgui.lua",
+    "hooks/stageendscreengui.lua",
+    "hooks/statisticsmanager.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 10
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "ragdoll sounds",
+  "source": {
+   "type": "mws",
+   "mod": 41786,
+   "file": 63475,
+   "version": "",
+   "size": 911,
+   "url": "https://storage.modworkshop.net/mods/files/download_32041_1682729791_f39a08c82c6efae6ab116164717c31ae.zip?filename=ragdoll%20sounds.zip.zip",
+   "changed": "2024-11-22T17:18:52.000000Z",
+   "sha256": "0a7cc8e4dc34d5d72e33bce757bb0ef85f75b9bcc0cd306ee57535c38a8d0332"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "ragdoll sounds",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "stoic drop in hud fix",
+  "source": {
+   "type": "mws",
+   "mod": 40070,
+   "file": 97796,
+   "version": "",
+   "size": 901,
+   "url": "https://storage.modworkshop.net/mods/files/40070_78832_0d4F7hj7cBn5eK6UWGJQuj8be6llEl9pjBmI8MYN.7z?filename=stoic%20drop%20in%20hud%20fix.7z",
+   "changed": "2026-05-22T15:00:13.000000Z",
+   "sha256": "ced8355a843787fd54b315f4240410a33b4f4798d4456233b608abce5282ec51"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "stoic drop in hud fix",
+   "changed": [
+    "mod.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
   }
  }
 ]

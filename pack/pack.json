@@ -6,20 +6,22 @@
   "Zen's Modpack"
  ],
  "bundled": [
-  "Drop-in Desync Fix",
+  "Clear Sights (Aimpoint and Combat Sight)",
   "DragonsBreath",
+  "Drop-in Desync Fix",
   "FirstPersonBody",
   "Hawk Fix",
   "Lobby & Join Fixes",
   "Network Crash Guards",
   "PD3 Interaction Animations",
+  "Rebirth SoundPack (no gunshots)",
   "Tactical Callout Engine",
   "Unlimited Enemy Render Distance",
   "Void UI Hotline",
+  "Xrano's Blood Decals",
   "Zen XAudio Setup",
   "Zen's Crew Loadout Previews",
   "Zen's Faithful Mask Preview",
-  "Zen's Hotline Scoreboard",
   "Zen's Intimidated Outlines"
  ],
  "never_bundle": [
@@ -55,6 +57,16 @@
   ],
   "Profile Character Saver": [
    "version.txt"
+  ],
+  "Less Clones, More Face Variations - The Randomizer": [
+   "assets/units/payday2/characters/ene_cop_1/ene_cop_1.sequence_manager.sblt_autoconvert",
+   "assets/units/payday2/characters/ene_murkywater_1/ene_murkywater_1.sequence_manager.sblt_autoconvert",
+   "assets/units/payday2/characters/ene_murkywater_1/ene_murkywater_1_new.sequence_manager.sblt_autoconvert",
+   "assets/units/payday2/characters/ragdoll.sequence_manager.sblt_autoconvert",
+   "assets/units/pd2_dlc1/characters/ene_security_gensec_1/ene_security_gensec_1.sequence_manager.sblt_autoconvert"
+  ],
+  "PD3 Interaction Animations": [
+   "last-animation-play.txt"
   ]
  },
  "loose": [
@@ -102,12 +114,13 @@
   "KineticHUD",
   "Hotline Miami HUD Reborn",
   "Vanilla Hud Improved Pack",
-  "VHIP"
+  "VHIP",
+  "Hotline Miami Hud",
+  "Zen's Hotline Scoreboard"
  ],
  "settings": {
   "mods/saves/BeardLib_Options.txt": "json",
   "mods/saves/DynamicSuspicionIndicators.json": "json",
-  "mods/saves/HMH.json": "json",
   "mods/saves/NRI_PIP_Savefile.txt": "json",
   "mods/saves/PMLH_save.txt": "json",
   "mods/saves/PMLH_save_listsconfig.txt": "json",
@@ -121,8 +134,14 @@
   "mods/saves/intanims_data.txt": "json",
   "mods/saves/lobby_player_info.txt": "json",
   "mods/saves/main_menu_music_volume.json": "json",
+  "mods/saves/MarkCiv_Options.txt": "json",
+  "mods/saves/enhanced_hitmarkers_options.txt": "json",
+  "mods/saves/zens_intimidated_outlines.json": "json",
   "mods/saves/blt_data.txt": "blt",
   "ReShade.ini": "ini",
   "ReShadePreset.ini": "ini"
- }
+ },
+ "skip_profiles": [
+  "Hotline Miami HUD"
+ ]
 }

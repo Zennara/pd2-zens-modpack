@@ -181,6 +181,9 @@ def settings():
         if kind == "blt":
             d = json.loads(data)
             ours = set(CONF["not_in_pack"])
+            active = d["profiles"][d["profile_index"] - 1]["name"]
+            d["profiles"] = [p for p in d["profiles"] if p["name"] not in CONF["skip_profiles"]]
+            d["profile_index"] = [p["name"] for p in d["profiles"]].index(active) + 1
             for p in d["profiles"]:
                 p["mods"] = {k: {"enabled": v["enabled"], "safe": True} for k, v in p["mods"].items()
                              if k not in ours and (GAME / "mods" / k).is_dir()}

@@ -22,28 +22,40 @@ M, O = "mods", "assets/mod_overrides"
 TDLQ = "http://pd2mods.z77.fr/update/%s.zip"
 NOT_MODS = {"saves", "logs", "downloads"}
 
-# ModWorkshop mod ids.
+# ModWorkshop mod ids. Not listed because the installed copy is repacked and has to be bundled: Rebirth SoundPack
+# (49899), Xrano's Blood Decals (28726), Clear Sights (20896 mixed with 27788).
 MWS = {
     M: {"AI_Teammate_Name_Tags": 60070, "Auto Fire Sound Fix": 20403, "Better Assault Indicator": 22712,
         "Better Melee Animation": 26768, "Difficulty Screen Animation": 20020, "Dynamic Weapon Animations": 45913,
         "Easy Reconnect": 58079, "Fix Blackscreen": 50665, "Fixed Crosskill sights and STRYK slide": 60069,
         "Hawks's Faithful Weapon Preview Reworked": 59654, "Infamy in Lobby": 41881,
         "Intro Cinematics": 27164, "Main Menu Music Volume": 58062, "Moving Hammer on All Pistols": 60177,
-        "MultipleWeaponModRows": 39375, "PD2 Native Bloom Controller": 58474, "PD3InteractMerged": 56153,
+        "MultipleWeaponModRows": 39375, "PD3InteractMerged": 56153,
         "Payday2_Flamethrower_Loop_Fix": 58606, "Peer mod list highlighter": 39250, "PiP Scopes": 58907,
         "Profile Character Saver": 60125, "Rack and Reload": 58927, "RandomHeistButton": 53580,
         "Reset Inventory Profiles": 25990, "Resmod NPC Weapons": 55491, "Show Mask in Outfit Screen": 26002,
         "Show Remaining Level XP": 38457, "Show Restart Button on Briefing Screen": 53405, "Simple Backups": 59002,
         "Skip Startup Intros": 58068, "Stop the crimespree loss on crash": 19568,
-        "Teammate Direction Indicator": 59932, "The Fixes": 23732, "TranslucentMissionBriefingGUI": 26849,
+        "The Fixes": 23732, "TranslucentMissionBriefingGUI": 26849,
+        "AI Teammates Use Heal Animation": 51600, "AutoGibbon's Messy Package SuperBLT Half": 22209,
+        "Drill Dig in": 35777, "Drop my Mag": 23156, "FexGuardFix": 29796, "First Person Armour": 34465,
+        "Fix Voiceline Overlap": 38021, "Immersive Dodge Sounds": 35278,
+        "Less Clones, More Face Variations - The Randomizer": 38917, "Mark Boss Enemies": 36639, "MarkCiv": 58030,
+        "Preplanning Pause Info": 59848, "Scrollable menus": 18991,
+        "Seamless Input Switch": 58517, "Streamlined NPC Lights": 50866,
+        "WeapFactoryManager Override+Forbid Caching": 55051, "firestarter30secs v2": 50542,
+        "ragdoll sounds": 41786, "stoic drop in hud fix": 40070,
         "base": 58345},
     O: {"3D weapon rails": 53714, "Ammo Pickup Outlines When Close": 60481, "Clean Sight Glass": 59795, "Consistent Equipment Textures": 57612,
-        "DOOM Inspired MASK Equip": 40198, "Dorps Blood Decals v2": 39220, "HD Arbiter": 58678,
+        "DOOM Inspired MASK Equip": 40198, "HD Arbiter": 58678,
         "HD Contraband": 58560, "HD Six Seven": 58719, "HD Some Masks": 58726, "HD Throwables": 58722,
         "Heister - FPS Gloves in TPS": 40378, "Moving Pump-Action Shotgun Bolt": 41224,
         "Old pd2_env_mid_day restoration": 56044, "Old pd2_env_night restoration": 37963,
         "PAYDAY 2 Tactical Vests - Enhanced Textures": 58063,
         "PAYDAY 2 The Payday Crew - Enhanced Textures": 57820,
+        "Better Boost Icons": 24808, 
+        "Hollywood Shootout Muzzle Flashes": 12606, "Old Sound System - Launch": 56543,
+        "The Particle Massacre (no guns, blood or menu)": 37435,
         "Restoration Mod Blood Effects": 38685, "Visual Fixes & Tweaks": 37161},
 }
 GH = "https://github.com/"
@@ -63,8 +75,8 @@ URLS = {
         "DynamicSuspicionIndicators": GH + "perry519/DynamicSuspicionIndicators/releases/download/v2.0.1/DynamicSuspicionIndicators.zip",
         "Extra Profiles and Skill Sets": GH + "ncakes/PD2-Extra-Profiles-and-Skill-Sets/releases/download/v3.0.1/Extra-Profiles-and-Skill-Sets_v3.0.1.zip",
         "Hawk": GH + "Hizuho/Hawk-Complete-Sound-Pack/releases/download/17.7/Hawk.zip",
-        "Hotline Miami Hud": GH + "Eightaan/mod_updates/raw/master/HotlineMiamiHud/HotlineMiamiHud.zip",
         "OutfitStreamFix": "https://gitlab.com/payday2-mods/outfitstreamfix/-/archive/master/outfitstreamfix-master.zip",
+        "Pause Menu": GH + "Jamemes/Pause-Menu/archive/refs/heads/main.zip",
         "Profile Character Saver": GH + "hypnessofficial/Character-Saving/archive/refs/heads/main.zip",
         "Radial Menu Vocalizer": GH + "Buurazu/Radial-Menu-Vocalizer/raw/main/Radial%20Menu%20Vocalizer.zip",
         "Refresh Rate Option": GH + "Jamemes/Refresh-Rate-Option/archive/refs/heads/main.zip",
@@ -72,6 +84,7 @@ URLS = {
         "VanillaHUD Plus": "https://gitlab.com/steam-test1/alternative-updates/-/raw/main/update/vanhudplus.zip",
         "Weapon Holsters": "https://updates.hoppip.at/pd2-weapon-holsters/download",
         "Weapon Shadows": "https://updates.hoppip.at/pd2-weapon-shadows/download",
+        "pd2_finished_time-main": GH + "vojin154/pd2_finished_time/archive/refs/heads/main.zip",
         "pd2-crashfixes": GH + "hcxdjkjk/pd2-crashfixes/archive/refs/heads/main.zip"},
     O: {"Hotline Miami Menu": GH + "Eightaan/mod_updates/raw/master/HotlineMiamiHud/HotlineMiamiMenu.zip",
         # Linked from the mod's ModWorkshop page (12710): "Main With Menu QF.rar".
@@ -189,6 +202,7 @@ def main():
                       + ("" if r["bad"] == 0 else f"  {(d['changed'] + d['missing'])[:4]}"), flush=True)
             else:
                 print(f"{'BIG' if r.get('big') else 'NONE':28} {r['folder']} {str(r.get('error') or r['tried'])[:160]}", flush=True)
+    old = {k: r for k, r in old.items() if (GAME / k[0] / k[1]).is_dir()}
     OUT.write_text(json.dumps([old[k] for k in sorted(old)], indent=1, ensure_ascii=False), "utf-8")
 
 
