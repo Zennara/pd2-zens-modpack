@@ -61,9 +61,9 @@ MWS = {
 GH = "https://github.com/"
 URLS = {
     M: {**{f: TDLQ % z for f, z in {
-        "Alphasort Mods": "AlphasortMods", "Anticrash": "Anticrash", "Bag Contour": "BagContour", "Celer": "Celer",
+        "Alphasort Mods": "AlphasortMods", "Anticrash": "Anticrash", "Bag Contour": "BagContour", "BuilDB": "BuilDB", "Celer": "Celer",
         "Civilian ! Marker for Drop-ins": "CivilianMarkerForDropins", "Drag and Drop Inventory": "DragDropInventory",
-        "Enhanced Hitmarkers": "EnhancedHitmarkers", "Fading Contour": "FadingContour",
+        "Enhanced Hitmarkers": "EnhancedHitmarkers", "Fading Contour": "FadingContour", "Flashing Swan Song": "FlashingSwanSong", "Iter": "Iter",
         "Less Inaccurate Weapon Laser": "LessInaccurateWeaponLaser", "Lobby Player Info": "LobbyPlayerInfo",
         "More Weapon Stats": "MoreWeaponStats", "No Duplicated Bullets": "NoDuplicatedBullets",
         "Pager Contour": "PagerContour", "QuickKeyboardInput": "QuickKeyboardInput", "Saw Helper": "SawHelper",
