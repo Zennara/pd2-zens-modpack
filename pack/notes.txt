@@ -1,1 +1,4 @@
-Fixes the download of two mods.
+28 new mods, 5 removed.
+New: Hollywood muzzle flashes, bigger explosions and impacts, more blood, more enemy faces, first person armor, a new sound mix, dropped magazines, dodge sounds, pausing while you are alone, civilian marking in stealth, boss outlines and finish times.
+Fixed: planks stuck in your hands, a double raise when aiming akimbos, missing arms on your shadow.
+Removed: Hotline Miami Hud, its scoreboard, Teammate Direction Indicator, Native Bloom Controller, Dorp's Blood Decals.
