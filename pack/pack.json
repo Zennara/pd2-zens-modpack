@@ -143,5 +143,8 @@
  },
  "skip_profiles": [
   "Hotline Miami HUD"
+ ],
+ "from_updater": [
+  "lua/AkimboAimFix.lua"
  ]
 }

@@ -218,6 +218,8 @@ def main():
     with ThreadPoolExecutor(6) as pool:
         items = list(pool.map(lambda r: make_item(r, out), rows))
     own = tree(ROOT / "mod" / "Zen's Modpack")
+    # Lua fixes that live in Zen's Mod Updater, which is not in the pack.
+    own |= {f: GAME / "mods" / "Zen's Mod Updater" / f for f in CONF["from_updater"]}
     items.append({"dir": "mods", "folder": "Zen's Modpack", "group": "core", "inside": "", "ops": [],
                   "src": [bundle("Zen's Modpack.zip", own, out)], "files": file_list(own)})
     items += list(loose_items(out))
