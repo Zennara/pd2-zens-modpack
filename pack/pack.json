@@ -2,6 +2,7 @@
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
  "game_build": "27529599",
  "not_in_pack": [
+  "Zen's Join Log",
   "Zen's Mod Updater",
   "Zen's Modpack"
  ],
@@ -24,8 +25,7 @@
   "Zen's Career in Lobby",
   "Zen's Crew Loadout Previews",
   "Zen's Faithful Mask Preview",
-  "Zen's Intimidated Outlines",
-  "Zen's Join Log"
+  "Zen's Intimidated Outlines"
  ],
  "never_bundle": [
   "Auto Fire Sound Fix",

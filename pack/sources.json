@@ -1996,10 +1996,11 @@
    "sha256": "62a09f6f082e99f9b3d52f8868d00b94268c244c232ed6a8faaaf125a4aeb1c2"
   },
   "tried": [],
-  "bad": 2,
+  "bad": 3,
   "diff": {
    "inside": "introcinematics128",
    "changed": [
+    "lua/managers/introcinematicmanager.lua",
     "main.xml",
     "mod.txt"
    ],

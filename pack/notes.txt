@@ -1,1 +1,3 @@
-Added a small log that records each step of joining a lobby, to find out why some joins time out. It goes to mods/logs and holds no tickets or account ids.
+Fixed: players who joined someone else crashed at the end of the intro on Nightclub, and could on Rats day 2.
+Fixed: the drag and drop inventory file grew by a line on every menu load.
+Removed: the join log from the last update. It did its job.

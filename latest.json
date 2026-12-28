@@ -1,16 +1,16 @@
 {
- "version": "1.2.0.4",
+ "version": "1.2.1.5",
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
- "notes": "Added a small log that records each step of joining a lobby, to find out why some joins time out. It goes to mods/logs and holds no tickets or account ids.",
+ "notes": "Fixed: players who joined someone else crashed at the end of the intro on Nightclub, and could on Rats day 2.\nFixed: the drag and drop inventory file grew by a line on every menu load.\nRemoved: the join log from the last update. It did its job.",
  "manifest": {
-  "asset": "v1.2.0.4/manifest.json.gz",
-  "sha256": "768c4f611bdbc9ecc4230d6e1be4e0f758fabf9b730d3a74b07a4771a1f49b1c",
-  "size": 652862
+  "asset": "v1.2.1.5/manifest.json.gz",
+  "sha256": "b4bdfaa139f2f75ffb570d54e4240318e65e81aebe914473a5031a861133346b",
+  "size": 652635
  },
  "installer": {
-  "version": "1.2.0.4",
-  "asset": "v1.2.0.4/ZensModpackSetup.exe",
-  "sha256": "d75ce41cf35eb4de1a2617e1ed0c0e049a40a5e453e07d407e34c678bd2d6cfe",
+  "version": "1.2.1.5",
+  "asset": "v1.2.1.5/ZensModpackSetup.exe",
+  "sha256": "5b8f866248d7c407b471bf23e747acafd0a9030162cd7a216fee1cac85186fd2",
   "size": 2536960
  }
 }
