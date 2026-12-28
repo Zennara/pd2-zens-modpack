@@ -2,6 +2,7 @@
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
  "game_build": "27529599",
  "not_in_pack": [
+  "Zen's Join Log",
   "Zen's Mod Updater",
   "Zen's Modpack"
  ],
