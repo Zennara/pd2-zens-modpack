@@ -1,4 +1,4 @@
-28 new mods, 5 removed.
-New: Hollywood muzzle flashes, bigger explosions and impacts, more blood, more enemy faces, first person armor, a new sound mix, dropped magazines, dodge sounds, pausing while you are alone, civilian marking in stealth, boss outlines and finish times.
-Fixed: planks stuck in your hands, a double raise when aiming akimbos, missing arms on your shadow.
-Removed: Hotline Miami Hud, its scoreboard, Teammate Direction Indicator, Native Bloom Controller, Dorp's Blood Decals.
+8 new mods, 5 updated.
+New: colored icons for weapons, weapon mods, melee, throwables, equipment, armor, outfits and masks, colored face icons for all heisters, the Career button in lobbies you joined, Iter (better AI pathing), BuilDB (import and export skill builds), Flashing Swan Song.
+Fixed: the double raise when aiming akimbos right after a reload or melee hit, and dragged inventory items being too big.
+Updated: 3D weapon rails, Better Assault Indicator, Translucent Mission Briefing, VanillaHUD Plus.

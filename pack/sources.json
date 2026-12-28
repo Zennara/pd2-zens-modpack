@@ -13,15 +13,13 @@
    "sha256": "ef71e653060bf5cb66356549c1ea214b7a2df2e1e61e8e5d9eadb3838fd82805"
   },
   "tried": [],
-  "bad": 1,
+  "bad": 0,
   "diff": {
    "inside": "3D weapon rails",
    "changed": [],
-   "missing": [
-    "units/pd2_dlc_xm26/weapons/wpn_fps_snp_perry_pts/extras/wpn_fps_snp_perry_extra_mount.model"
-   ],
+   "missing": [],
    "extra": [],
-   "same_names": 102
+   "same_names": 103
   }
  },
  {
@@ -103,6 +101,87 @@
  },
  {
   "dir": "assets/mod_overrides",
+  "folder": "Colored Heister Faces",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Colored Weapon Mods Icons",
+  "source": {
+   "type": "mws",
+   "mod": 36755,
+   "file": 107321,
+   "version": "",
+   "size": 13895226,
+   "url": "https://storage.modworkshop.net/mods/files/36755_28908_Dm1qfNXamzuY9z0L5j1gHSQQWqxUFvCaLyUpUAgX.zip?filename=Colored%20Weapon%20Mods%20Icons.zip",
+   "changed": "2026-12-22T23:22:24.000000Z",
+   "sha256": "49a93c21c034bc2666c1ab50d1e774f0d833c82c82aca63b94330ec91361d82c"
+  },
+  "tried": [],
+  "bad": 12,
+  "diff": {
+   "inside": "Colored Weapon Mods Icons",
+   "changed": [],
+   "missing": [
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_concealment_p1.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_concealment_p2.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_concealment_p3.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_damage_p1.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_damage_p2.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_recoil_p1.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_recoil_p2.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_spread_n1.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_spread_p1.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_total_ammo_p1.texture",
+    "guis/dlcs/boost_in_lootdrop/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_bonus_total_ammo_p3.texture",
+    "guis/dlcs/in33/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_charm_pumpkin.texure"
+   ],
+   "extra": [
+    "guis/dlcs/in33/textures/pd2/blackmarket/icons/mods/wpn_fps_upg_charm_pumpkin.texture"
+   ],
+   "same_names": 866
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "Complete FEDNET Icons",
+  "source": {
+   "type": "mws",
+   "mod": 53594,
+   "file": 88145,
+   "version": "",
+   "size": 10130331,
+   "url": "https://storage.modworkshop.net/mods/files/53594_211078_nYkyPbJh7mcr2I9OmCJh82z9Dxfthse8AMuEWzfz.zip?filename=Complete%20FEDNET%20Icons.zip",
+   "changed": "2025-08-26T09:20:17.000000Z",
+   "sha256": "06dd382f226d5d1dcadfd5e147403337aa4e9a76002d9576e0df3ba0165c9956"
+  },
+  "tried": [],
+  "bad": 13,
+  "diff": {
+   "inside": "Complete FEDNET Icons",
+   "changed": [],
+   "missing": [
+    "guis/dlcs/character_pack_bonnie/textures/pd2/blackmarket/icons/melee_weapons/whiskey.texture",
+    "guis/dlcs/copr/textures/pd2/hud_copr_ability.texture",
+    "guis/dlcs/joy/textures/pd2/hud_pocket_ecm_jammer.texture",
+    "guis/dlcs/mxm/textures/pd2/ordnance_bag.texture",
+    "guis/dlcs/mxm/textures/pd2/sticky_grenade.texture",
+    "guis/dlcs/pda10/textures/pd2/blackmarket/icons/melee_weapons/piggy_hammer.texture",
+    "guis/dlcs/pxp1/textures/pd2/hud_poison_gas_grenade.texture",
+    "guis/dlcs/sawp/textures/pd2/equipment_sawp.texture",
+    "guis/dlcs/xm21/textures/pd2/hud_snowball.texture",
+    "guis/textures/pd2/equipment.texture",
+    "guis/textures/pd2/equipment_02.texture",
+    "icon.png",
+    "main.xml"
+   ],
+   "extra": [],
+   "same_names": 1032
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
   "folder": "Consistent Equipment Textures",
   "source": {
    "type": "mws",
@@ -151,6 +230,31 @@
     "anims/fps/unarmed/mask_equip.animation"
    ],
    "same_names": 1
+  }
+ },
+ {
+  "dir": "assets/mod_overrides",
+  "folder": "FEDNET Icons Unofficial Update",
+  "source": {
+   "type": "mws",
+   "mod": 57062,
+   "file": 107336,
+   "version": "",
+   "size": 301543,
+   "url": "https://storage.modworkshop.net/mods/files/57062_52010_mTPpMDhGg7EEhGvlUqrsnksNrmCn2hgl36WerQby.rar?filename=Fednet%20icons%20unnoficial%20update.rar",
+   "changed": "2026-12-23T11:45:16.000000Z",
+   "sha256": "f8093f63fafd75162e9058f08c9b40dce856dc0cda128b37ef7bbff9c0c84f22"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": ".",
+   "changed": [],
+   "missing": [
+    "config to use.jpg"
+   ],
+   "extra": [],
+   "same_names": 20
   }
  },
  {
@@ -1164,12 +1268,12 @@
   "source": {
    "type": "mws",
    "mod": 22712,
-   "file": 106843,
-   "version": "r179",
-   "size": 233514,
-   "url": "https://storage.modworkshop.net/mods/files/22712_52338_o8qEQqen3aPHm6FL4uzXTq9wY9OCeyF8haR2mgqy.zip?filename=BAI.zip",
-   "changed": "2026-12-09T09:56:35.000000Z",
-   "sha256": "76b45775fbfaede30a65f080784ab42465ec4d668aeb7098f333a95da7bf7c15"
+   "file": 107552,
+   "version": "r180",
+   "size": 233683,
+   "url": "https://storage.modworkshop.net/mods/files/22712_52338_u14FBGJks7Quzg5JtxkS4RGUwNKxOHHzvzrjjBzZ.zip?filename=BAI.zip",
+   "changed": "2026-12-27T17:25:23.000000Z",
+   "sha256": "b5556940caf10885d544cd93ff10c6b279b63ba8239388f99ba34693e9c9ceb4"
   },
   "tried": [],
   "bad": 0,
@@ -1204,6 +1308,27 @@
    "missing": [],
    "extra": [],
    "same_names": 5
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "BuilDB",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/BuilDB.zip",
+   "size": 21243,
+   "sha256": "a77cbca1182ae0da3e2782d5a6f08dc9f11a1ce4d9563281ee384df0da6a9e10"
+  },
+  "tried": [],
+  "bad": 1,
+  "diff": {
+   "inside": "BuilDB",
+   "changed": [
+    "lua/_pd2builder.lua"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 17
   }
  },
  {
@@ -1318,10 +1443,12 @@
    "sha256": "9d1a24b5d6af42f6c2a73a97623aa0817bcbbca37e25a575f2e748225c27a559"
   },
   "tried": [],
-  "bad": 0,
+  "bad": 1,
   "diff": {
    "inside": "Drag and Drop Inventory",
-   "changed": [],
+   "changed": [
+    "lua/blackmarketgui.lua"
+   ],
    "missing": [],
    "extra": [],
    "same_names": 6
@@ -1654,6 +1781,25 @@
  },
  {
   "dir": "mods",
+  "folder": "Flashing Swan Song",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/FlashingSwanSong.zip",
+   "size": 7306,
+   "sha256": "be432e7830db7eb478a8016b982ce40acca05513b299283ed1aa5a6877c1c7e9"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Flashing Swan Song",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 4
+  }
+ },
+ {
+  "dir": "mods",
   "folder": "Hawk",
   "source": {
    "type": "url",
@@ -1700,6 +1846,7 @@
     "cache/118c825d6d46f43b_1797840227_8.tga",
     "cache/118c825d6d46f43b_1798090079_2.tga",
     "cache/118c825d6d46f43b_1798333739_1.tga",
+    "cache/118c825d6d46f43b_1798344993_1.tga",
     "cache/155db8f9f9aa9f39_1797825685_1.tga",
     "cache/155db8f9f9aa9f39_1797827202_7.tga",
     "cache/155db8f9f9aa9f39_1797827468_16.tga",
@@ -1715,8 +1862,13 @@
     "cache/1cc95ccfeda305e5_1797848501_1.tga",
     "cache/1cc95ccfeda305e5_1798330209_1.tga",
     "cache/1cc95ccfeda305e5_1798330283_3.tga",
+    "cache/1cc95ccfeda305e5_1798410828_4.tga",
+    "cache/1e5297bbcee30fb7_1798365933_1.tga",
+    "cache/247d55f4befc0e64_1798410678_1.tga",
+    "cache/247d55f4befc0e64_1798410960_5.tga",
     "cache/40dff69c6b32ede2_1797827207_12.tga",
     "cache/40dff69c6b32ede2_1797832777_1.tga",
+    "cache/44e569b84e872d9c_1798405814_2.tga",
     "cache/4d5a3d1c6200fecc_1797827200_5.tga",
     "cache/54ebf33a41a36d90_1797827194_1.tga",
     "cache/54ebf33a41a36d90_1797840327_9.tga",
@@ -1747,17 +1899,24 @@
     "cache/8b522630c737251c_1798330805_6.tga",
     "cache/8d5ab628399ed292_1797835193_1.tga",
     "cache/8d5ab628399ed292_1797835199_2.tga",
+    "cache/9c0d7b24cbc59988_1798348237_1.tga",
+    "cache/9c0d7b24cbc59988_1798348320_2.tga",
+    "cache/9c0d7b24cbc59988_1798410747_2.tga",
     "cache/9d2025b1279cd745_1797827196_2.tga",
     "cache/9eee893ed1b564de_1797898088_2.tga",
     "cache/9eee893ed1b564de_1797898094_3.tga",
     "cache/afee9b3f1b61cee1_1797827205_10.tga",
     "cache/afee9b3f1b61cee1_1797848522_2.tga",
     "cache/b807343cb83cb1e0_1798330636_5.tga",
+    "cache/b807343cb83cb1e0_1798410755_3.tga",
     "cache/bf9efb551d0d4fcf_1797835457_6.tga",
     "cache/c56bff945ff68466_1798005481_1.tga",
     "cache/c56bff945ff68466_1798008992_1.tga",
+    "cache/c56bff945ff68466_1798351972_1.tga",
+    "cache/c56bff945ff68466_1798420440_1.tga",
     "cache/c84ae57a3bcf0eaa_1797827209_14.tga",
     "cache/c84ae57a3bcf0eaa_1797835322_5.tga",
+    "cache/c84ae57a3bcf0eaa_1798405766_1.tga",
     "cache/cdb586f7ce5e8fcb_1797898161_4.tga",
     "cache/ce403446f3ee47ae_1797898041_1.tga",
     "cache/d1313fd5e8c6328f_1797827197_3.tga",
@@ -1849,6 +2008,25 @@
     "lua/zen_portal_override.lua"
    ],
    "same_names": 140
+  }
+ },
+ {
+  "dir": "mods",
+  "folder": "Iter",
+  "source": {
+   "type": "url",
+   "url": "http://pd2mods.z77.fr/update/Iter.zip",
+   "size": 68330,
+   "sha256": "0b6f9507c43f63ce9776c5329ae59b02395b81393078d22a35120829a128cac4"
+  },
+  "tried": [],
+  "bad": 0,
+  "diff": {
+   "inside": "Iter",
+   "changed": [],
+   "missing": [],
+   "extra": [],
+   "same_names": 32
   }
  },
  {
@@ -2771,12 +2949,12 @@
   "source": {
    "type": "mws",
    "mod": 26849,
-   "file": 105310,
-   "version": "0.0.2.8",
-   "size": 20939,
-   "url": "https://storage.modworkshop.net/mods/files/26849_17040_ImZ8xWetJEeV4x7ZSiFCqh9tltlEhHjnXz4wQsrJ.zip?filename=TranslucentMissionBriefingGUI.zip",
-   "changed": "2026-10-28T16:10:03.000000Z",
-   "sha256": "0a343f0028b1624ab6dc5e12b21b0a1d4228201594342af8a04ca4e1130690ca"
+   "file": 107548,
+   "version": "0.0.2.9",
+   "size": 21032,
+   "url": "https://storage.modworkshop.net/mods/files/26849_17040_YKjhGcFzGxuw02Ns76MDyXJb36N2HeOIcraPnMv1.zip?filename=TranslucentMissionBriefingGUI.zip",
+   "changed": "2026-12-27T15:28:49.000000Z",
+   "sha256": "632536c84e8e3f372e9b44d332d171776695dd8b0f3b9a6525b7b1466d76fe4b"
   },
   "tried": [],
   "bad": 0,
@@ -2804,12 +2982,14 @@
    "sha256": "1d9cb25ab38afa102b13ec0736ba07e91efbb19fb9c20166bc70e91e21ebcf97"
   },
   "tried": [],
-  "bad": 2,
+  "bad": 4,
   "diff": {
    "inside": "VanillaHUD Plus",
    "changed": [
     "lua/customwaypoints.lua",
-    "lua/hudlist.lua"
+    "lua/hudlist.lua",
+    "lua/menutweaks.lua",
+    "lua/utils/inputdialog.lua"
    ],
    "missing": [],
    "extra": [],
@@ -2907,6 +3087,12 @@
  {
   "dir": "mods",
   "folder": "Zen XAudio Setup",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
+  "folder": "Zen's Career in Lobby",
   "source": null,
   "tried": []
  },

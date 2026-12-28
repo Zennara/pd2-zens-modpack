@@ -1,16 +1,16 @@
 {
- "version": "1.1.0.2",
+ "version": "1.2.0.3",
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
- "notes": "28 new mods, 5 removed.\nNew: Hollywood muzzle flashes, bigger explosions and impacts, more blood, more enemy faces, first person armor, a new sound mix, dropped magazines, dodge sounds, pausing while you are alone, civilian marking in stealth, boss outlines and finish times.\nFixed: planks stuck in your hands, a double raise when aiming akimbos, missing arms on your shadow.\nRemoved: Hotline Miami Hud, its scoreboard, Teammate Direction Indicator, Native Bloom Controller, Dorp's Blood Decals.",
+ "notes": "8 new mods, 5 updated.\nNew: colored icons for weapons, weapon mods, melee, throwables, equipment, armor, outfits and masks, colored face icons for all heisters, the Career button in lobbies you joined, Iter (better AI pathing), BuilDB (import and export skill builds), Flashing Swan Song.\nFixed: the double raise when aiming akimbos right after a reload or melee hit, and dragged inventory items being too big.\nUpdated: 3D weapon rails, Better Assault Indicator, Translucent Mission Briefing, VanillaHUD Plus.",
  "manifest": {
-  "asset": "v1.1.0.2/manifest.json.gz",
-  "sha256": "b94268abad7181a44924dc55362a12349d3b9b352448b192d0643503c460a2f1",
-  "size": 553405
+  "asset": "v1.2.0.3/manifest.json.gz",
+  "sha256": "2c962918663d98d4516ee58a0c5751741099bdbe728b908b3f886f6ae33b26cc",
+  "size": 652666
  },
  "installer": {
-  "version": "1.1.0.2",
-  "asset": "v1.1.0.2/ZensModpackSetup.exe",
-  "sha256": "c084c40a1b56ea3c63b85888e663beda06fa0459035d0fe33cc651b22d55b9b9",
+  "version": "1.2.0.3",
+  "asset": "v1.2.0.3/ZensModpackSetup.exe",
+  "sha256": "167e47eed12913e1c1e6e175549b9bfa55e2c6dbcff90544818e369b247018b5",
   "size": 2536960
  }
 }
