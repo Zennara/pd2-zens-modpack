@@ -1,16 +1,16 @@
 {
- "version": "1.2.1.5",
+ "version": "1.3.0.6",
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
- "notes": "Fixed: players who joined someone else crashed at the end of the intro on Nightclub, and could on Rats day 2.\nFixed: the drag and drop inventory file grew by a line on every menu load.\nRemoved: the join log from the last update. It did its job.",
+ "notes": "New: the + after the max bags in the Tab menu goes away once everything that could hide a bag is open (20 heists).\nFixed: the max bags number went up every time you secured a bag on some heists.\nFixed: marking a civilian in casing now plays the pointing animation, like marking a guard.",
  "manifest": {
-  "asset": "v1.2.1.5/manifest.json.gz",
-  "sha256": "b4bdfaa139f2f75ffb570d54e4240318e65e81aebe914473a5031a861133346b",
-  "size": 652635
+  "asset": "v1.3.0.6/manifest.json.gz",
+  "sha256": "5ed18f3cd12ff9dcf0c53ea44c29305c47b16455693572ca24b85d46f236ab3b",
+  "size": 652852
  },
  "installer": {
-  "version": "1.2.1.5",
-  "asset": "v1.2.1.5/ZensModpackSetup.exe",
-  "sha256": "5b8f866248d7c407b471bf23e747acafd0a9030162cd7a216fee1cac85186fd2",
+  "version": "1.3.0.6",
+  "asset": "v1.3.0.6/ZensModpackSetup.exe",
+  "sha256": "9516b3119916781d0aa4bfa733a3ec07f3fba7fd39f112d790fcf7a9ffce96ed",
   "size": 2536960
  }
 }

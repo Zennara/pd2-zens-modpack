@@ -1,3 +1,3 @@
-Fixed: players who joined someone else crashed at the end of the intro on Nightclub, and could on Rats day 2.
-Fixed: the drag and drop inventory file grew by a line on every menu load.
-Removed: the join log from the last update. It did its job.
+New: the + after the max bags in the Tab menu goes away once everything that could hide a bag is open (20 heists).
+Fixed: the max bags number went up every time you secured a bag on some heists.
+Fixed: marking a civilian in casing now plays the pointing animation, like marking a guard.

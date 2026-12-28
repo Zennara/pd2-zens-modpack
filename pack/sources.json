@@ -1914,6 +1914,7 @@
     "cache/c56bff945ff68466_1798008992_1.tga",
     "cache/c56bff945ff68466_1798351972_1.tga",
     "cache/c56bff945ff68466_1798420440_1.tga",
+    "cache/c56bff945ff68466_1798439451_1.tga",
     "cache/c84ae57a3bcf0eaa_1797827209_14.tga",
     "cache/c84ae57a3bcf0eaa_1797835322_5.tga",
     "cache/c84ae57a3bcf0eaa_1798405766_1.tga",
@@ -2165,10 +2166,12 @@
    "sha256": "fb0d8eda62efd2604bfb720562adc044397f7ccbb14f85e5d2e1895524c84cde"
   },
   "tried": [],
-  "bad": 0,
+  "bad": 1,
   "diff": {
    "inside": "MarkCiv",
-   "changed": [],
+   "changed": [
+    "lua/markciv.lua"
+   ],
    "missing": [],
    "extra": [],
    "same_names": 3
@@ -3112,12 +3115,6 @@
  {
   "dir": "mods",
   "folder": "Zen's Intimidated Outlines",
-  "source": null,
-  "tried": []
- },
- {
-  "dir": "mods",
-  "folder": "Zen's Join Log",
   "source": null,
   "tried": []
  },
