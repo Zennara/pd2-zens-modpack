@@ -191,6 +191,17 @@ def settings():
                                "keybinds": [k for k in d["keybinds"] if k.get("pc")]}, ensure_ascii=False)
         elif kind == "ini":
             data = "\r\n".join(l for l in data.splitlines() if not l.startswith("IntermediateCachePath=")) + "\r\n"
+        # Things a mod remembers from my last session, which are no settings to share.
+        fixed = CONF["settings_fixed"].get(path)
+        if fixed:
+            d = json.loads(data)
+            for where, value in fixed.items():
+                *parents, last = where.split("/")
+                node = d
+                for part in parents:
+                    node = node[part]
+                node[last] = value
+            data = json.dumps(d, ensure_ascii=False)
         for bad in ("76561", "Keagan", "\\Users\\"):
             assert bad not in data, f"{path} holds personal data: {bad}"
         res.append({"path": path, "kind": kind, "group": "reshade" if path.startswith("ReShade") else "core", "data": data})
