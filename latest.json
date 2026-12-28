@@ -1,16 +1,16 @@
 {
- "version": "1.2.0.3",
+ "version": "1.2.0.4",
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
- "notes": "8 new mods, 5 updated.\nNew: colored icons for weapons, weapon mods, melee, throwables, equipment, armor, outfits and masks, colored face icons for all heisters, the Career button in lobbies you joined, Iter (better AI pathing), BuilDB (import and export skill builds), Flashing Swan Song.\nFixed: the double raise when aiming akimbos right after a reload or melee hit, and dragged inventory items being too big.\nUpdated: 3D weapon rails, Better Assault Indicator, Translucent Mission Briefing, VanillaHUD Plus.",
+ "notes": "Added a small log that records each step of joining a lobby, to find out why some joins time out. It goes to mods/logs and holds no tickets or account ids.",
  "manifest": {
-  "asset": "v1.2.0.3/manifest.json.gz",
-  "sha256": "2c962918663d98d4516ee58a0c5751741099bdbe728b908b3f886f6ae33b26cc",
-  "size": 652666
+  "asset": "v1.2.0.4/manifest.json.gz",
+  "sha256": "768c4f611bdbc9ecc4230d6e1be4e0f758fabf9b730d3a74b07a4771a1f49b1c",
+  "size": 652862
  },
  "installer": {
-  "version": "1.2.0.3",
-  "asset": "v1.2.0.3/ZensModpackSetup.exe",
-  "sha256": "167e47eed12913e1c1e6e175549b9bfa55e2c6dbcff90544818e369b247018b5",
+  "version": "1.2.0.4",
+  "asset": "v1.2.0.4/ZensModpackSetup.exe",
+  "sha256": "d75ce41cf35eb4de1a2617e1ed0c0e049a40a5e453e07d407e34c678bd2d6cfe",
   "size": 2536960
  }
 }

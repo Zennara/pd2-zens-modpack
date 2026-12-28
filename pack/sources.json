@@ -3116,6 +3116,12 @@
  },
  {
   "dir": "mods",
+  "folder": "Zen's Join Log",
+  "source": null,
+  "tried": []
+ },
+ {
+  "dir": "mods",
   "folder": "Zen's Mod Updater",
   "source": null,
   "tried": []

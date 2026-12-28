@@ -1,4 +1,1 @@
-8 new mods, 5 updated.
-New: colored icons for weapons, weapon mods, melee, throwables, equipment, armor, outfits and masks, colored face icons for all heisters, the Career button in lobbies you joined, Iter (better AI pathing), BuilDB (import and export skill builds), Flashing Swan Song.
-Fixed: the double raise when aiming akimbos right after a reload or melee hit, and dragged inventory items being too big.
-Updated: 3D weapon rails, Better Assault Indicator, Translucent Mission Briefing, VanillaHUD Plus.
+Added a small log that records each step of joining a lobby, to find out why some joins time out. It goes to mods/logs and holds no tickets or account ids.
