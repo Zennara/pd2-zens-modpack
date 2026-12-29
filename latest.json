@@ -1,16 +1,16 @@
 {
- "version": "1.3.0.6",
+ "version": "1.3.1.7",
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
- "notes": "New: the + after the max bags in the Tab menu goes away once everything that could hide a bag is open (20 heists).\nFixed: the max bags number went up every time you secured a bag on some heists.\nFixed: marking a civilian in casing now plays the pointing animation, like marking a guard.",
+ "notes": "Fixed: players without the modpack crashed when joining your Big Bank lobby. Only the host needs this update.\nFixed: your gun could turn invisible after going back into casing and the heist then going loud.",
  "manifest": {
-  "asset": "v1.3.0.6/manifest.json.gz",
-  "sha256": "5ed18f3cd12ff9dcf0c53ea44c29305c47b16455693572ca24b85d46f236ab3b",
-  "size": 652852
+  "asset": "v1.3.1.7/manifest.json.gz",
+  "sha256": "ec498dee2971cdf5da1320f93edc3b75e9de36c3d7c188ba3fe5c28e9f94db03",
+  "size": 652927
  },
  "installer": {
-  "version": "1.3.0.6",
-  "asset": "v1.3.0.6/ZensModpackSetup.exe",
-  "sha256": "9516b3119916781d0aa4bfa733a3ec07f3fba7fd39f112d790fcf7a9ffce96ed",
+  "version": "1.3.1.7",
+  "asset": "v1.3.1.7/ZensModpackSetup.exe",
+  "sha256": "9036979b11b7cfeb512ad8bbb71552bb59062112a5584f29571ec140f19057df",
   "size": 2536960
  }
 }

@@ -1,3 +1,2 @@
-New: the + after the max bags in the Tab menu goes away once everything that could hide a bag is open (20 heists).
-Fixed: the max bags number went up every time you secured a bag on some heists.
-Fixed: marking a civilian in casing now plays the pointing animation, like marking a guard.
+Fixed: players without the modpack crashed when joining your Big Bank lobby. Only the host needs this update.
+Fixed: your gun could turn invisible after going back into casing and the heist then going loud.
