@@ -24,6 +24,7 @@ NOT_MODS = {"saves", "logs", "downloads"}
 
 # ModWorkshop mod ids. Not listed because the installed copy is repacked and has to be bundled: Rebirth SoundPack
 # (49899), Xrano's Blood Decals (28726), Clear Sights (20896 mixed with 27788).
+# HedyL removed the archive for FPS Gloves in TPS 2.0.7 (40378). Bundle that version with credit.
 MWS = {
     M: {"AI_Teammate_Name_Tags": 60070, "Auto Fire Sound Fix": 20403, "Better Assault Indicator": 22712,
         "Better Melee Animation": 26768, "Contextual Achievements": 57336,
@@ -50,7 +51,7 @@ MWS = {
     O: {"3D weapon rails": 53714, "Ammo Pickup Outlines When Close": 60481, "Clean Sight Glass": 59795, "Consistent Equipment Textures": 57612,
         "DOOM Inspired MASK Equip": 40198, "HD Arbiter": 58678,
         "HD Contraband": 58560, "HD Six Seven": 58719, "HD Some Masks": 58726, "HD Throwables": 58722,
-        "Heister - FPS Gloves in TPS": 40378, "Moving Pump-Action Shotgun Bolt": 41224,
+        "Moving Pump-Action Shotgun Bolt": 41224,
         "Old pd2_env_mid_day restoration": 56044, "Old pd2_env_night restoration": 37963,
         "PAYDAY 2 Tactical Vests - Enhanced Textures": 58063,
         "PAYDAY 2 The Payday Crew - Enhanced Textures": 57820,
@@ -167,6 +168,7 @@ def check(item):
     except Exception as e:
         res["error"] = str(e)[:200]
         return res
+    best = None
     for src in cands:
         if src.get("size", 0) > BIG and not big:
             res["tried"].append({"skipped_big": src["size"], "file": src["file"]})
@@ -180,9 +182,13 @@ def check(item):
             res["tried"].append({"url": src["url"], "error": str(e)[:200]})
             continue
         bad = len(c["changed"]) + len(c["missing"])
-        if c["same_names"] and (res["source"] is None or bad < res["bad"]):
+        # Count files absent from the archive too. A small add-on such as Only Jacket
+        # can otherwise beat the full crew download when a few textures changed.
+        score = (bad + len(c["extra"]), -c["same_names"])
+        if c["same_names"] and (best is None or score < best):
+            best = score
             res.update(source=src, bad=bad, diff=c)
-        if bad == 0 and c["same_names"]:
+        if score[0] == 0 and c["same_names"]:
             break
     return res
 

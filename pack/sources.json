@@ -375,25 +375,8 @@
  {
   "dir": "assets/mod_overrides",
   "folder": "Heister - FPS Gloves in TPS",
-  "source": {
-   "type": "mws",
-   "mod": 40378,
-   "file": 104839,
-   "version": "2.0.7",
-   "size": 41047996,
-   "url": "https://storage.modworkshop.net/mods/files/40378_31157_MelKUPFRgS5eL8Yuhc4riMnP7JSyBcgjqCMFJCjo.zip?filename=Heister%20-%20FPS%20Gloves%20in%20TPS.zip",
-   "changed": "2026-10-18T23:55:04.000000Z",
-   "sha256": "5f69d9cfd74592e726593c0964061433be0d2bd97ccef11e0da3fa605cd9e1a0"
-  },
-  "tried": [],
-  "bad": 0,
-  "diff": {
-   "inside": "Heister - FPS Gloves in TPS",
-   "changed": [],
-   "missing": [],
-   "extra": [],
-   "same_names": 105
-  }
+  "source": null,
+  "tried": []
  },
  {
   "dir": "assets/mod_overrides",
@@ -633,23 +616,28 @@
   "source": {
    "type": "mws",
    "mod": 57820,
-   "file": 101137,
-   "version": "1.3",
-   "size": 325562236,
-   "url": "https://storage.modworkshop.net/mods/files/57820_121062_XxSrTlkeKCxyV7JZwS2nVHLWftFrgBXu2lpytDOn.rar?filename=Payday%20Crew%20-%20Enhanced%20Textures.rar",
-   "changed": "2026-07-29T06:23:34.000000Z",
-   "sha256": "71be46400e85d28702bd9f302374b82207851c88a200695c087c1d0a40395975"
+   "file": 107694,
+   "version": "1.4",
+   "size": 311704563,
+   "url": "https://storage.modworkshop.net/mods/files/57820_121062_1y1JXGIfqdF1ZKnAKvv89XEr7BhGLVPaWtUaKxJe.rar?filename=Payday%20Crew%20-%20Enhanced%20Assets.rar",
+   "changed": "2026-12-30T15:00:02.000000Z",
+   "sha256": "47b9c5bd4d4f2f7e32b268e9b28657cabde72ce9d9ab8b59a28ea413dd51847a"
   },
   "tried": [],
-  "bad": 1,
+  "bad": 3,
   "diff": {
-   "inside": "PAYDAY 2 The Payday Crew - Enhanced Textures",
-   "changed": [],
+   "inside": "Enhanced Payday Crew Assets",
+   "changed": [
+    "units/payday2/characters/shared_textures/jacket_body_df.texture",
+    "units/payday2/characters/shared_textures/jacket_head_df.texture"
+   ],
    "missing": [
     "units/pd2_dlc_myh/characters/npc_criminals_myh/npc_criminal_myh_head_df.texture"
    ],
-   "extra": [],
-   "same_names": 55
+   "extra": [
+    "units/payday2/characters/shared_textures/desktop.ini"
+   ],
+   "same_names": 54
   }
  },
  {

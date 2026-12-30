@@ -13,6 +13,7 @@
   "Drop-in Desync Fix",
   "FirstPersonBody",
   "Hawk Fix",
+  "Heister - FPS Gloves in TPS",
   "Lobby & Join Fixes",
   "Network Crash Guards",
   "PD3 Interaction Animations",
@@ -37,7 +38,9 @@
   "Restoration Mod Blood Effects",
   "Visual Fixes & Tweaks"
  ],
- "take_newest": [],
+ "take_newest": [
+  "PAYDAY 2 The Payday Crew - Enhanced Textures"
+ ],
  "hd": [
   "HD Arbiter",
   "HD Contraband",
@@ -49,6 +52,9 @@
   "Re-Texture Project"
  ],
  "runtime_files": {
+  "PAYDAY 2 The Payday Crew - Enhanced Textures": [
+   "units/pd2_dlc_myh/characters/npc_criminals_myh/npc_criminal_myh_head_df.texture"
+  ],
   "Hawks's Faithful Weapon Preview Reworked": [
    "cache",
    "native/native.log",

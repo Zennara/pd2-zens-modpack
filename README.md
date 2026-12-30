@@ -14,6 +14,9 @@ When a new version is out, the main menu shows "Modpack update available".
 Each mod is downloaded from its author's own link. The release only holds what has no working direct
 link, and copies of small mods whose link always gives the newest version instead of the one in the pack.
 
+The pack includes [Heister - FPS Gloves in TPS 2.0.7](https://modworkshop.net/mod/40378) by HedyL
+with the author's permission to redistribute it for free with credit.
+
 ## How it works
 
 - `tools/sources.py` finds the download of every installed mod and compares it with the installed copy.

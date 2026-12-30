@@ -142,6 +142,11 @@ def make_item(row, out):
     path = GAME / root / name
     newer = name in CONF["take_newest"]
     if newer:
+        # A partial download can be the only candidate if the full archive was skipped.
+        # Never silently drop installed assets when using the author's newer files.
+        missing = [p for p in row["diff"]["extra"] if Path(p).name.lower() != "desktop.ini"]
+        if missing:
+            raise ValueError(f"{name}: incomplete archive, missing {missing[:3]}. Check sources.py --big.")
         src = row["source"]
         key = f"mws{src['file']}" if src["type"] == "mws" else hashlib.sha1(src["url"].encode()).hexdigest()[:12]
         path = WORK / "x" / key / row["diff"]["inside"]
