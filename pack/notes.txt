@@ -1,2 +1,4 @@
-Fixed: players without the modpack crashed when joining your Big Bank lobby. Only the host needs this update.
-Fixed: your gun could turn invisible after going back into casing and the heist then going loud.
+New: a Side Jobs button below Career in every lobby.
+Fixed: the bag maximum in the Tab menu was one too high in many Golden Grin Casino games.
+Fixed: the bag maximum climbed in Under the Hammer, changed while walking around in Shacklethorne Auction, and showed 3 in Hell's Island, which has no loot.
+Fixed: delivered servers now count as secured in Firestarter day 2 and Hoxton Breakout day 2.

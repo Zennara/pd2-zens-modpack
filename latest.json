@@ -1,16 +1,16 @@
 {
- "version": "1.3.1.7",
+ "version": "1.4.0.8",
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
- "notes": "Fixed: players without the modpack crashed when joining your Big Bank lobby. Only the host needs this update.\nFixed: your gun could turn invisible after going back into casing and the heist then going loud.",
+ "notes": "New: a Side Jobs button below Career in every lobby.\nFixed: the bag maximum in the Tab menu was one too high in many Golden Grin Casino games.\nFixed: the bag maximum climbed in Under the Hammer, changed while walking around in Shacklethorne Auction, and showed 3 in Hell's Island, which has no loot.\nFixed: delivered servers now count as secured in Firestarter day 2 and Hoxton Breakout day 2.",
  "manifest": {
-  "asset": "v1.3.1.7/manifest.json.gz",
-  "sha256": "ec498dee2971cdf5da1320f93edc3b75e9de36c3d7c188ba3fe5c28e9f94db03",
-  "size": 652927
+  "asset": "v1.4.0.8/manifest.json.gz",
+  "sha256": "50886acb3140cb098fb791778b177bc729edd72e9ed777e7d16ae16c7cab01e6",
+  "size": 652945
  },
  "installer": {
-  "version": "1.3.1.7",
-  "asset": "v1.3.1.7/ZensModpackSetup.exe",
-  "sha256": "9036979b11b7cfeb512ad8bbb71552bb59062112a5584f29571ec140f19057df",
+  "version": "1.4.0.8",
+  "asset": "v1.4.0.8/ZensModpackSetup.exe",
+  "sha256": "38533a8afcd62e1eb03407a3aea10ed5dc193a7d4dd00d7ce61d14db566a915b",
   "size": 2536960
  }
 }
