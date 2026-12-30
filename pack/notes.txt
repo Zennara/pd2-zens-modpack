@@ -1,4 +1,3 @@
-New: a Side Jobs button below Career in every lobby.
-Fixed: the bag maximum in the Tab menu was one too high in many Golden Grin Casino games.
-Fixed: the bag maximum climbed in Under the Hammer, changed while walking around in Shacklethorne Auction, and showed 3 in Hell's Island, which has no loot.
-Fixed: delivered servers now count as secured in Firestarter day 2 and Hoxton Breakout day 2.
+Open a Crime.net contract to see its achievements. In the lobby, choose Heist Achievements to see what you're missing.
+During a heist, hold Tab and press Jump (Space by default) to see missing achievements for that heist. Scroll with the mouse wheel or Page Up and Page Down. Your tracked choices stay saved.
+Fixed two broken downloads. The optional HD crew textures include Jacket's updated face and outfit.

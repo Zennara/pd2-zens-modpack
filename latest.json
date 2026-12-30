@@ -1,16 +1,16 @@
 {
- "version": "1.4.0.8",
+ "version": "1.5.0.9",
  "base": "https://github.com/Zennara/pd2-zens-modpack/releases/download/",
- "notes": "New: a Side Jobs button below Career in every lobby.\nFixed: the bag maximum in the Tab menu was one too high in many Golden Grin Casino games.\nFixed: the bag maximum climbed in Under the Hammer, changed while walking around in Shacklethorne Auction, and showed 3 in Hell's Island, which has no loot.\nFixed: delivered servers now count as secured in Firestarter day 2 and Hoxton Breakout day 2.",
+ "notes": "Open a Crime.net contract to see its achievements. In the lobby, choose Heist Achievements to see what you're missing.\nDuring a heist, hold Tab and press Jump (Space by default) to see missing achievements for that heist. Scroll with the mouse wheel or Page Up and Page Down. Your tracked choices stay saved.\nFixed two broken downloads. The optional HD crew textures include Jacket's updated face and outfit.",
  "manifest": {
-  "asset": "v1.4.0.8/manifest.json.gz",
-  "sha256": "50886acb3140cb098fb791778b177bc729edd72e9ed777e7d16ae16c7cab01e6",
-  "size": 652945
+  "asset": "v1.5.0.9/manifest.json.gz",
+  "sha256": "a58650ea0d2a54d520020cb7a690f489ef7f9d7e77fa692dafa8e8ad6895aee5",
+  "size": 655608
  },
  "installer": {
-  "version": "1.4.0.8",
-  "asset": "v1.4.0.8/ZensModpackSetup.exe",
-  "sha256": "38533a8afcd62e1eb03407a3aea10ed5dc193a7d4dd00d7ce61d14db566a915b",
+  "version": "1.5.0.9",
+  "asset": "v1.5.0.9/ZensModpackSetup.exe",
+  "sha256": "a24d7f212a6d486c17acf652756f9874dff8573a9366b9dc441f9921829bdd78",
   "size": 2536960
  }
 }
