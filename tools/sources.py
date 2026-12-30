@@ -26,7 +26,8 @@ NOT_MODS = {"saves", "logs", "downloads"}
 # (49899), Xrano's Blood Decals (28726), Clear Sights (20896 mixed with 27788).
 MWS = {
     M: {"AI_Teammate_Name_Tags": 60070, "Auto Fire Sound Fix": 20403, "Better Assault Indicator": 22712,
-        "Better Melee Animation": 26768, "Difficulty Screen Animation": 20020, "Dynamic Weapon Animations": 45913,
+        "Better Melee Animation": 26768, "Contextual Achievements": 57336,
+        "Difficulty Screen Animation": 20020, "Dynamic Weapon Animations": 45913,
         "Easy Reconnect": 58079, "Fix Blackscreen": 50665, "Fixed Crosskill sights and STRYK slide": 60069,
         "Hawks's Faithful Weapon Preview Reworked": 59654, "Infamy in Lobby": 41881,
         "Intro Cinematics": 27164, "Main Menu Music Volume": 58062, "Moving Hammer on All Pistols": 60177,

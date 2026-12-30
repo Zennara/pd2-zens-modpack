@@ -1390,6 +1390,32 @@
  },
  {
   "dir": "mods",
+  "folder": "Contextual Achievements",
+  "source": {
+   "type": "mws",
+   "mod": 57336,
+   "file": 98974,
+   "version": "",
+   "size": 9831,
+   "url": "https://storage.modworkshop.net/mods/files/57336_225939_mMB3mbTZiES2GeHnyBNvbq8Sqw6EkczAKhDgrKYW.rar?filename=Contextual%20Achievements.rar",
+   "changed": "2026-06-07T03:55:21.000000Z",
+   "sha256": "89eca211ea47efd2ce5266b629e1b6590130e0441ced2c5223dd242df000fd87"
+  },
+  "tried": [],
+  "bad": 2,
+  "diff": {
+   "inside": "Contextual Achievements",
+   "changed": [
+    "main.lua",
+    "mod.txt"
+   ],
+   "missing": [],
+   "extra": [],
+   "same_names": 2
+  }
+ },
+ {
+  "dir": "mods",
   "folder": "DeadObjectGuard",
   "source": {
    "type": "url",
