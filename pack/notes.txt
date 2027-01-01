@@ -1,3 +1,1 @@
-Open a Crime.net contract to see its achievements. In the lobby, choose Heist Achievements to see what you're missing.
-During a heist, hold Tab and press Jump (Space by default) to see missing achievements for that heist. Scroll with the mouse wheel or Page Up and Page Down. Your tracked choices stay saved.
-Fixed two broken downloads. The optional HD crew textures include Jacket's updated face and outfit.
+Fixed the timer and heist name in the top left disappearing after a police assault ended.
